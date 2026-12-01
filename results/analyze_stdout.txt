@@ -1,0 +1,444 @@
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+C:\ProgramData\Anaconda3\envs\mamba_final\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+
+== ham_val
+          label tier  n_seeds  bacc_mean  bacc_sd  macro_f1_mean  macro_auc_mean  mel_sens@0.8_mean  malignant_auc_mean  ece_mean
+       SwinV2-L   XL        5      0.813    0.007          0.696           0.927              0.905               0.901     0.372
+       SwinV2-B    L        5      0.779    0.023          0.659           0.901              0.865               0.896     0.368
+     ConvNeXt-B    L        5      0.775    0.004          0.677           0.903              0.870               0.888     0.405
+       VMamba-B    L        5      0.765    0.012          0.669           0.887              0.880               0.886     0.382
+     ConvNeXt-T    M        5      0.765    0.015          0.668           0.889              0.877               0.878     0.369
+       SwinV2-T    M        5      0.755    0.018          0.622           0.906              0.892               0.902     0.311
+     MambaOut-T    M        5      0.748    0.014          0.589           0.909              0.874               0.903     0.264
+       VMamba-T    M        5      0.747    0.019          0.610           0.898              0.870               0.886     0.294
+EfficientNet-B0    S        5      0.729    0.026          0.591           0.909              0.782               0.866     0.258
+         Vim-Ti    S        5      0.726    0.023          0.611           0.877              0.854               0.900     0.318
+    MobileViT-S    S        5      0.719    0.020          0.598           0.886              0.820               0.866     0.311
+  MobileNetV3-L    S        5      0.658    0.055          0.494           0.891              0.780               0.871     0.191
+
+== ham_test
+          label tier  n_seeds  bacc_mean  bacc_sd  macro_f1_mean  macro_auc_mean  mel_sens@0.8_mean  malignant_auc_mean  ece_mean
+     ConvNeXt-B    L        5      0.831    0.009          0.718           0.936              0.868               0.885     0.399
+       SwinV2-L   XL        5      0.812    0.016          0.702           0.932              0.901               0.884     0.376
+       SwinV2-B    L        5      0.800    0.032          0.669           0.923              0.870               0.871     0.372
+     ConvNeXt-T    M        5      0.798    0.013          0.673           0.924              0.854               0.876     0.354
+       VMamba-B    L        5      0.788    0.027          0.684           0.910              0.874               0.870     0.376
+       SwinV2-T    M        5      0.786    0.023          0.642           0.926              0.893               0.891     0.311
+     MambaOut-T    M        5      0.780    0.015          0.592           0.939              0.869               0.891     0.250
+       VMamba-T    M        5      0.764    0.029          0.618           0.921              0.873               0.882     0.290
+EfficientNet-B0    S        5      0.749    0.036          0.593           0.936              0.799               0.862     0.244
+         Vim-Ti    S        5      0.747    0.021          0.608           0.917              0.843               0.876     0.306
+    MobileViT-S    S        5      0.738    0.006          0.610           0.898              0.813               0.857     0.297
+  MobileNetV3-L    S        5      0.669    0.066          0.488           0.907              0.730               0.847     0.189
+
+== isic_val
+          label tier  n_seeds  bacc_mean  bacc_sd  macro_f1_mean  macro_auc_mean  mel_sens@0.8_mean  malignant_auc_mean  ece_mean
+       SwinV2-L   XL        5      0.866    0.010          0.704           0.951              0.933               0.913     0.382
+     ConvNeXt-T    M        5      0.866    0.008          0.729           0.952              0.905               0.905     0.375
+     ConvNeXt-B    L        5      0.839    0.083          0.733           0.935              0.914               0.922     0.416
+       VMamba-B    L        5      0.811    0.066          0.702           0.915              0.952               0.921     0.393
+    MobileViT-S    S        5      0.807    0.010          0.648           0.946              0.886               0.865     0.311
+       SwinV2-B    L        5      0.797    0.101          0.670           0.936              0.943               0.918     0.381
+       VMamba-T    M        5      0.795    0.090          0.658           0.932              0.943               0.930     0.316
+       SwinV2-T    M        5      0.749    0.081          0.668           0.889              0.933               0.927     0.338
+EfficientNet-B0    S        5      0.742    0.111          0.669           0.907              0.886               0.925     0.279
+     MambaOut-T    M        5      0.717    0.074          0.618           0.894              0.962               0.927     0.272
+         Vim-Ti    S        5      0.708    0.016          0.676           0.890              0.933               0.925     0.325
+  MobileNetV3-L    S        5      0.694    0.118          0.531           0.952              0.876               0.889     0.217
+
+== isic_test
+          label tier  n_seeds  bacc_mean  bacc_sd  macro_f1_mean  macro_auc_mean  mel_sens@0.8_mean  malignant_auc_mean  ece_mean
+       SwinV2-L   XL        5      0.800    0.011          0.728           0.922              0.908               0.903     0.330
+       SwinV2-B    L        5      0.774    0.022          0.688           0.913              0.889               0.902     0.325
+     ConvNeXt-B    L        5      0.772    0.021          0.704           0.903              0.855               0.886     0.361
+     ConvNeXt-T    M        5      0.764    0.021          0.680           0.910              0.873               0.885     0.319
+       SwinV2-T    M        5      0.760    0.025          0.655           0.920              0.887               0.903     0.254
+     MambaOut-T    M        5      0.750    0.017          0.617           0.930              0.868               0.895     0.214
+       VMamba-B    L        5      0.748    0.021          0.678           0.897              0.885               0.888     0.336
+       VMamba-T    M        5      0.747    0.017          0.633           0.919              0.876               0.902     0.238
+         Vim-Ti    S        5      0.717    0.020          0.618           0.900              0.881               0.894     0.273
+EfficientNet-B0    S        5      0.709    0.019          0.609           0.906              0.822               0.869     0.218
+    MobileViT-S    S        5      0.702    0.010          0.622           0.906              0.853               0.881     0.258
+  MobileNetV3-L    S        5      0.636    0.051          0.508           0.880              0.791               0.863     0.159
+
+== pad
+          label tier  n_seeds  bacc_mean  bacc_sd  macro_f1_mean  macro_auc_mean  mel_sens@0.8_mean  malignant_auc_mean  ece_mean
+       SwinV2-L   XL        5      0.383    0.013          0.351           0.734              0.612               0.722     0.267
+       SwinV2-B    L        5      0.329    0.029          0.309           0.692              0.423               0.685     0.295
+         Vim-Ti    S        5      0.324    0.029          0.298           0.680              0.469               0.684     0.288
+       VMamba-B    L        5      0.309    0.051          0.278           0.670              0.412               0.699     0.260
+     ConvNeXt-T    M        5      0.303    0.037          0.281           0.673              0.415               0.643     0.324
+       SwinV2-T    M        5      0.301    0.036          0.296           0.709              0.504               0.674     0.317
+     ConvNeXt-B    L        5      0.295    0.041          0.276           0.669              0.419               0.652     0.317
+     MambaOut-T    M        5      0.293    0.017          0.256           0.691              0.462               0.709     0.282
+       VMamba-T    M        5      0.270    0.030          0.258           0.685              0.527               0.666     0.288
+EfficientNet-B0    S        5      0.261    0.094          0.247           0.682              0.381               0.655     0.346
+    MobileViT-S    S        5      0.237    0.023          0.238           0.670              0.342               0.584     0.435
+  MobileNetV3-L    S        5      0.217    0.040          0.183           0.618              0.208               0.627     0.368
+
+Best (by val): swinv2_l
+  hypothesis tier         model      comparator       metric    diff   ci_lo   ci_hi      p  margin supported
+          H1    S        vim_ti efficientnet_b0         bacc -0.0019 -0.0316  0.0258 0.9270  0.0200     False
+          H1    M      vmamba_t      convnext_t         bacc -0.0339 -0.0573 -0.0114 0.0050  0.0200     False
+          H1    L      vmamba_b        swinv2_b         bacc -0.0118 -0.0289  0.0052 0.1700  0.0200     False
+          H2    - mobilenetv3_l        swinv2_l mel_sens@0.8 -0.1714 -0.2185 -0.1239 0.0000  0.0500     False
+          H2    - mobilenetv3_l        swinv2_l mel_sens@0.9 -0.2036 -0.2561 -0.1500 0.0000  0.0500     False
+H2-secondary    - mobilenetv3_l        swinv2_l         bacc -0.1426 -0.1671 -0.1192 0.0000     NaN       NaN

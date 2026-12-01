@@ -1,0 +1,143 @@
+{
+ "baselines": {
+  "status": "ok",
+  "start": "10-14 09:41:12",
+  "minutes": 1176.3
+ },
+ "dermgate": {
+  "status": "ok",
+  "start": "10-15 05:17:30",
+  "minutes": 549.2
+ },
+ "link_dermgate": {
+  "status": "ok",
+  "start": "10-15 14:26:43",
+  "minutes": 0.0
+ },
+ "analyze_1": {
+  "status": "ok",
+  "start": "10-15 14:26:43",
+  "minutes": 4.0
+ },
+ "stale_exports": {
+  "status": "ok",
+  "start": "10-15 14:30:42",
+  "minutes": 0.0
+ },
+ "export": {
+  "status": "ok",
+  "start": "10-15 14:30:42",
+  "minutes": 151.0
+ },
+ "int8eval": {
+  "status": "ok",
+  "start": "10-15 17:01:42",
+  "minutes": 87.1
+ },
+ "wait_idle": {
+  "status": "ok",
+  "start": "10-15 18:28:46",
+  "minutes": 2.1
+ },
+ "benchmark_all": {
+  "status": "ok",
+  "start": "10-15 18:30:51",
+  "minutes": 11.1
+ },
+ "ort_latency_all": {
+  "status": "ok",
+  "start": "10-15 18:41:55",
+  "minutes": 957.3
+ },
+ "bench_dermgate": {
+  "status": "ok",
+  "start": "10-16 10:39:12",
+  "minutes": 2.7
+ },
+ "analyze_2": {
+  "status": "ok",
+  "start": "10-16 10:41:55",
+  "minutes": 4.3
+ },
+ "analyze_dermgate": {
+  "status": "ok",
+  "start": "10-16 10:46:15",
+  "minutes": 1.2
+ },
+ "cascade": {
+  "status": "ok",
+  "start": "10-16 10:47:25",
+  "minutes": 3.0
+ },
+ "cost": {
+  "status": "ok",
+  "start": "10-16 10:50:28",
+  "minutes": 0.0
+ },
+ "robustness": {
+  "status": "ok",
+  "start": "10-16 10:50:29",
+  "minutes": 29.5
+ },
+ "xai": {
+  "status": "ok",
+  "start": "10-16 11:20:01",
+  "minutes": 7.1
+ },
+ "pad_adapt_main": {
+  "status": "ok",
+  "start": "10-16 11:27:06",
+  "minutes": 0.1
+ },
+ "figures": {
+  "status": "ok",
+  "start": "10-16 11:27:13",
+  "minutes": 0.5
+ },
+ "_done": "12-01 13:41:53",
+ "dermgate2": {
+  "status": "ok",
+  "start": "10-16 11:41:53",
+  "minutes": 341.0
+ },
+ "link_dermgate2": {
+  "status": "ok",
+  "start": "10-16 17:22:50",
+  "minutes": 0.0
+ },
+ "analyze_dermgate2": {
+  "status": "ok",
+  "start": "10-16 17:22:50",
+  "minutes": 1.1
+ },
+ "wait_idle_2": {
+  "status": "ok",
+  "start": "10-16 17:23:58",
+  "minutes": 2.1
+ },
+ "bench_dermgate2": {
+  "status": "ok",
+  "start": "10-16 17:26:04",
+  "minutes": 2.6
+ },
+ "analyze_3": {
+  "status": "ok",
+  "start": "10-16 17:28:40",
+  "minutes": 5.0
+ },
+ "cascade_2": {
+  "status": "ok",
+  "start": "10-16 17:33:39",
+  "minutes": 4.0
+ },
+ "cost_2": {
+  "status": "ok",
+  "start": "10-16 17:37:41",
+  "minutes": 0.0
+ },
+ "figures_2": {
+  "status": "ok",
+  "start": "10-16 17:37:41",
+  "minutes": 0.5
+ }
+}

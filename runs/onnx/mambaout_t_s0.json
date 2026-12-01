@@ -1,0 +1,1 @@
+{"model": "mambaout_t", "seed": 0, "onnx_export": "ok", "export_s": 2.371068000793457, "onnx_fp32_MB": 92.61246585845947, "ort_max_abs_diff": 7.152557373046875e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 23.93045997619629, "int8_argmax_agree_fp32": 0.421875}

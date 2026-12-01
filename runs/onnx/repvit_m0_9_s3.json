@@ -1,0 +1,1 @@
+{"model": "repvit_m0_9", "seed": 3, "onnx_export": "ok", "export_s": 1.491875171661377, "onnx_fp32_MB": 17.97385597229004, "ort_max_abs_diff": 4.947185516357422e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 5.257068634033203, "int8_argmax_agree_fp32": 0.4375}

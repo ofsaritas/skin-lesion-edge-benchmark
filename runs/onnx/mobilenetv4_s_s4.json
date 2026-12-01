@@ -1,0 +1,1 @@
+{"model": "mobilenetv4_s", "seed": 4, "onnx_export": "ok", "export_s": 0.8083257675170898, "onnx_fp32_MB": 9.518518447875977, "ort_max_abs_diff": 2.8014183044433594e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 2.663813591003418, "int8_argmax_agree_fp32": 0.9375}

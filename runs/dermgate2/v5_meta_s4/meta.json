@@ -1,0 +1,108 @@
+{
+ "backbone": "repvit_m0_9",
+ "stage": "meta",
+ "variant": "v5",
+ "seed": 4,
+ "lr": null,
+ "epochs": null,
+ "patience": 10,
+ "bs": 64,
+ "warmup_fixed": 0,
+ "kd": 0,
+ "causal": 0,
+ "directions": 4,
+ "ssm": 0,
+ "init": [],
+ "alpha_jnd": 1.0,
+ "phase": "dermgate2",
+ "lr_new": 0.0003,
+ "lr_used": 0.001,
+ "epochs_used": 30,
+ "best_val_bacc": 0.3347656038339114,
+ "best_epoch": 5,
+ "epochs_run": 16,
+ "train_time_s": 3.031745195388794,
+ "warmup": [],
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 2.5798396975905806,
+   "val_bacc": 0.298992673992674
+  },
+  {
+   "epoch": 1,
+   "train_loss": 2.4536206633956343,
+   "val_bacc": 0.3160861936805333
+  },
+  {
+   "epoch": 2,
+   "train_loss": 2.415070984098646,
+   "val_bacc": 0.3333444591300316
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.4163441128200955,
+   "val_bacc": 0.320088637777317
+  },
+  {
+   "epoch": 4,
+   "train_loss": 2.4100465597929777,
+   "val_bacc": 0.32623538387653866
+  },
+  {
+   "epoch": 5,
+   "train_loss": 2.398649392304597,
+   "val_bacc": 0.3347656038339114
+  },
+  {
+   "epoch": 6,
+   "train_loss": 2.40387225151062,
+   "val_bacc": 0.3148495614661028
+  },
+  {
+   "epoch": 7,
+   "train_loss": 2.4043511549631753,
+   "val_bacc": 0.3208923164129577
+  },
+  {
+   "epoch": 8,
+   "train_loss": 2.3925690121120877,
+   "val_bacc": 0.3222165041181923
+  },
+  {
+   "epoch": 9,
+   "train_loss": 2.402568878950896,
+   "val_bacc": 0.3280361602978286
+  },
+  {
+   "epoch": 10,
+   "train_loss": 2.412915415234036,
+   "val_bacc": 0.3241718642165514
+  },
+  {
+   "epoch": 11,
+   "train_loss": 2.390045307300709,
+   "val_bacc": 0.32742079408273195
+  },
+  {
+   "epoch": 12,
+   "train_loss": 2.394209287784718,
+   "val_bacc": 0.30142804835491743
+  },
+  {
+   "epoch": 13,
+   "train_loss": 2.3936646337862366,
+   "val_bacc": 0.3041570100585564
+  },
+  {
+   "epoch": 14,
+   "train_loss": 2.3990776538848877,
+   "val_bacc": 0.30809699238199734
+  },
+  {
+   "epoch": 15,
+   "train_loss": 2.3884357346428766,
+   "val_bacc": 0.2922317745856545
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"model": "swinv2_l", "seed": 0, "onnx_export": "ok", "export_s": 14.937445163726807, "onnx_fp32_MB": 749.1747064590454, "ort_max_abs_diff": 7.748603820800781e-06, "ort_argmax_agree": 1.0, "int8": "failed: RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Squeeze node. Name:'/layers/layers.0/blocks.0/attn/Squeeze_2'"}

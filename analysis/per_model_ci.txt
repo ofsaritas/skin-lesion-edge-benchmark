@@ -1,0 +1,26 @@
+Per-model interval for the five-seed mean balanced accuracy on the HAM10000 internal test.
+Computed from the stored logits at the chosen learning rate. Argmax is invariant to a positive temperature, so raw ham_test logits were used.
+Resamples: 2,000 draws of the 1,503 test images, with replacement, numpy Generator seed 0.
+Inside each draw, balanced accuracy is averaged across seeds 0--4. A class absent from a draw is omitted from that draw.
+The interval is the 2.5 and 97.5 percentiles. It is not the five-seed sample standard deviation.
+Point estimates match summary_metrics.csv bacc_mean to numerical noise.
+This interval was not one of the three hypotheses locked on 12 October 2026.
+
+model	point	lo	hi	stored_mean	stored_sd
+convnext_b	0.830955	0.809578	0.850881	0.830955	0.009364
+convnext_t	0.797865	0.768864	0.826957	0.797865	0.012932
+efficientnet_b0	0.748700	0.724975	0.772425	0.748700	0.035547
+fasternet_t0	0.768278	0.743060	0.792693	0.768278	0.016183
+mambaout_t	0.780141	0.750981	0.808236	0.780141	0.014735
+mobilenetv3_l	0.669395	0.640274	0.698158	0.669395	0.066318
+mobilenetv4_s	0.717521	0.692408	0.743251	0.717521	0.027672
+mobileone_s1	0.768225	0.746345	0.790642	0.768225	0.010522
+mobilevit_s	0.737925	0.701070	0.771887	0.737925	0.006481
+repvit_m0_9	0.726586	0.695948	0.758173	0.726586	0.016035
+starnet_s2	0.770957	0.742601	0.797684	0.770957	0.016651
+swinv2_b	0.799944	0.769960	0.828653	0.799944	0.032335
+swinv2_l	0.811993	0.783169	0.839417	0.811993	0.016184
+swinv2_t	0.785870	0.754499	0.818205	0.785870	0.022982
+vim_ti	0.746799	0.711784	0.780815	0.746799	0.020998
+vmamba_b	0.788129	0.754407	0.819237	0.788129	0.026683
+vmamba_t	0.763984	0.726506	0.799765	0.763984	0.029418

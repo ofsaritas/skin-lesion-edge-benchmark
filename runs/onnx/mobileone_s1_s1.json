@@ -1,0 +1,1 @@
+{"model": "mobileone_s1", "seed": 1, "onnx_export": "ok", "export_s": 0.920499324798584, "onnx_fp32_MB": 13.347414016723633, "ort_max_abs_diff": 2.9802322387695312e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 3.6527481079101562, "int8_argmax_agree_fp32": 0.90625}

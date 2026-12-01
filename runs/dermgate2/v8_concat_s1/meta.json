@@ -1,0 +1,101 @@
+{
+ "backbone": "repvit_m0_9",
+ "stage": "concat",
+ "variant": "v8",
+ "seed": 1,
+ "lr": null,
+ "epochs": null,
+ "patience": 10,
+ "bs": 64,
+ "warmup_fixed": 0,
+ "kd": 0,
+ "causal": 0,
+ "directions": 4,
+ "ssm": 0,
+ "init": [
+  ".\\runs\\dermgate2\\v5_image_s1\\best.pt",
+  ".\\runs\\dermgate2\\v5_meta_s1\\best.pt@tok,meta_mlp,meta_head"
+ ],
+ "alpha_jnd": 1.0,
+ "phase": "dermgate2",
+ "lr_new": 0.0003,
+ "lr_used": 0.001,
+ "epochs_used": 20,
+ "best_val_bacc": 0.6884132737267933,
+ "best_epoch": 3,
+ "epochs_run": 14,
+ "train_time_s": 60.45311665534973,
+ "warmup": [],
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 2.414430466266947,
+   "val_bacc": 0.592367810937821
+  },
+  {
+   "epoch": 1,
+   "train_loss": 1.8084819382483805,
+   "val_bacc": 0.6297736683092762
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.6892979035683728,
+   "val_bacc": 0.6582604201255783
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.6709505100862696,
+   "val_bacc": 0.6884132737267933
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.6710074691597474,
+   "val_bacc": 0.665808978816143
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.6638302682736599,
+   "val_bacc": 0.6664496359790019
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.6679842018206186,
+   "val_bacc": 0.6608523339336221
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.6616178521322549,
+   "val_bacc": 0.6627857577708621
+  },
+  {
+   "epoch": 8,
+   "train_loss": 1.6597195710610906,
+   "val_bacc": 0.6574607492805109
+  },
+  {
+   "epoch": 9,
+   "train_loss": 1.668947204537348,
+   "val_bacc": 0.6532433477762603
+  },
+  {
+   "epoch": 10,
+   "train_loss": 1.6443254564880232,
+   "val_bacc": 0.6621752969213601
+  },
+  {
+   "epoch": 11,
+   "train_loss": 1.642935332901981,
+   "val_bacc": 0.6622250149009263
+  },
+  {
+   "epoch": 12,
+   "train_loss": 1.6478715970975544,
+   "val_bacc": 0.665701925279525
+  },
+  {
+   "epoch": 13,
+   "train_loss": 1.6554530815247002,
+   "val_bacc": 0.6768729745215772
+  }
+ ]
+}

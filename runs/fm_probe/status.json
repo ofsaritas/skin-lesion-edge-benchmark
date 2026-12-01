@@ -1,0 +1,10 @@
+{
+ "done": [
+  "dinov2_l",
+  "dinov3_l",
+  "monet",
+  "biomedclip"
+ ],
+ "skipped": [],
+ "time": "2026-10-22 21:13:30"
+}

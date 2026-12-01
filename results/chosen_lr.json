@@ -1,0 +1,19 @@
+{
+ "convnext_b": 0.0003,
+ "convnext_t": 0.0003,
+ "efficientnet_b0": 0.001,
+ "fasternet_t0": 0.001,
+ "mambaout_t": 3e-05,
+ "mobilenetv3_l": 0.003,
+ "mobilenetv4_s": 0.0003,
+ "mobileone_s1": 0.0003,
+ "mobilevit_s": 0.0001,
+ "repvit_m0_9": 3e-05,
+ "starnet_s2": 0.0001,
+ "swinv2_b": 0.0001,
+ "swinv2_l": 3e-05,
+ "swinv2_t": 3e-05,
+ "vim_ti": 3e-05,
+ "vmamba_b": 0.0001,
+ "vmamba_t": 3e-05
+}

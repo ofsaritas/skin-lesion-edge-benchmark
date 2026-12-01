@@ -1,0 +1,1 @@
+{"model": "fasternet_t0", "seed": 2, "onnx_export": "ok", "export_s": 0.635040283203125, "onnx_fp32_MB": 10.073397636413574, "ort_max_abs_diff": 4.291534423828125e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 2.8114137649536133, "int8_argmax_agree_fp32": 0.84375}

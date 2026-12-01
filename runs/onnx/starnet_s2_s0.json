@@ -1,0 +1,1 @@
+{"model": "starnet_s2", "seed": 0, "onnx_export": "ok", "export_s": 0.713026762008667, "onnx_fp32_MB": 13.079601287841797, "ort_max_abs_diff": 9.357929229736328e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 3.6537017822265625, "int8_argmax_agree_fp32": 0.703125}

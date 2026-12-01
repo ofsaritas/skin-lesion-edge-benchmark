@@ -1,0 +1,85 @@
+{
+ "backbone": "repvit_m0_9",
+ "stage": "adapter",
+ "variant": "v5a1",
+ "seed": 2,
+ "lr": null,
+ "epochs": null,
+ "patience": 10,
+ "bs": 64,
+ "warmup_fixed": 0,
+ "kd": 0,
+ "causal": 0,
+ "directions": 4,
+ "ssm": 0,
+ "init": [
+  ".\\runs\\dermgate2\\v5_fusion_s2\\best.pt"
+ ],
+ "alpha_jnd": 1.0,
+ "phase": "dermgate2",
+ "lr_new": 0.0003,
+ "lr_used": 0.001,
+ "epochs_used": 20,
+ "best_val_bacc": 0.19825818526777145,
+ "best_epoch": 0,
+ "epochs_run": 11,
+ "train_time_s": 25.180415153503418,
+ "warmup": [],
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 16.562252407982236,
+   "val_bacc": 0.19825818526777145
+  },
+  {
+   "epoch": 1,
+   "train_loss": 16.38236563546317,
+   "val_bacc": 0.19612936880180273
+  },
+  {
+   "epoch": 2,
+   "train_loss": 16.181179500761488,
+   "val_bacc": 0.19616038404909109
+  },
+  {
+   "epoch": 3,
+   "train_loss": 16.10765929449172,
+   "val_bacc": 0.1759051693398198
+  },
+  {
+   "epoch": 4,
+   "train_loss": 15.97121134258452,
+   "val_bacc": 0.1544503609175108
+  },
+  {
+   "epoch": 5,
+   "train_loss": 15.817730631147112,
+   "val_bacc": 0.16830658652496386
+  },
+  {
+   "epoch": 6,
+   "train_loss": 15.997818583533878,
+   "val_bacc": 0.15019504176857462
+  },
+  {
+   "epoch": 7,
+   "train_loss": 15.8207639058431,
+   "val_bacc": 0.12593972261963846
+  },
+  {
+   "epoch": 8,
+   "train_loss": 15.896478607541038,
+   "val_bacc": 0.15931753956537684
+  },
+  {
+   "epoch": 9,
+   "train_loss": 15.757349695478167,
+   "val_bacc": 0.12911396068749353
+  },
+  {
+   "epoch": 10,
+   "train_loss": 15.777949242364793,
+   "val_bacc": 0.13100241593110426
+  }
+ ]
+}

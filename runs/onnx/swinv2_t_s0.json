@@ -1,0 +1,1 @@
+{"model": "swinv2_t", "seed": 0, "onnx_export": "ok", "export_s": 3.581336259841919, "onnx_fp32_MB": 106.69930839538574, "ort_max_abs_diff": 4.2282044887542725e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 27.97240161895752, "int8_argmax_agree_fp32": 0.859375}

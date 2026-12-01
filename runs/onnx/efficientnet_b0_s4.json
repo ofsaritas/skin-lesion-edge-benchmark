@@ -1,0 +1,1 @@
+{"model": "efficientnet_b0", "seed": 4, "onnx_export": "ok", "export_s": 1.0522606372833252, "onnx_fp32_MB": 15.297637939453125, "ort_max_abs_diff": 7.178634405136108e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 4.594322204589844, "int8_argmax_agree_fp32": 0.828125}

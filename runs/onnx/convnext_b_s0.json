@@ -1,0 +1,1 @@
+{"model": "convnext_b", "seed": 0, "onnx_export": "ok", "export_s": 6.027779579162598, "onnx_fp32_MB": 334.21145248413086, "ort_max_abs_diff": 2.9280781745910645e-06, "ort_argmax_agree": 1.0, "int8": "failed: Fail: [ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running MatMul node. Name:'/stages/stages.2/blocks/blocks.21/mlp/fc1/MatMul' Statu"}

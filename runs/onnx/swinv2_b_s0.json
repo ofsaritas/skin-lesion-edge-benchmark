@@ -1,0 +1,1 @@
+{"model": "swinv2_b", "seed": 0, "onnx_export": "ok", "export_s": 10.520713567733765, "onnx_fp32_MB": 333.79620456695557, "ort_max_abs_diff": 7.3909759521484375e-06, "ort_argmax_agree": 1.0, "int8": "failed: RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Mul node. Name:'/layers/layers.2/blocks.1/mlp/act/Mul' Status"}

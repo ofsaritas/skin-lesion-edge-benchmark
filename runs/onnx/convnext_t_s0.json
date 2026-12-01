@@ -1,0 +1,1 @@
+{"model": "convnext_t", "seed": 0, "onnx_export": "ok", "export_s": 1.9308111667633057, "onnx_fp32_MB": 106.2201099395752, "ort_max_abs_diff": 5.245208740234375e-06, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 27.21657371520996, "int8_argmax_agree_fp32": 0.21875}

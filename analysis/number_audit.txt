@@ -1,0 +1,547 @@
+## COHORT
+ham_train images 7009 lesions 5229 classes {1: 4693, 0: 777, 4: 769, 2: 359, 3: 230, 6: 99, 5: 82}
+ham_val images 1503 lesions 1122 classes {1: 1007, 0: 168, 4: 165, 2: 78, 3: 48, 6: 21, 5: 16}
+ham_test images 1503 lesions 1119 classes {1: 1005, 0: 168, 4: 165, 2: 77, 3: 49, 6: 22, 5: 17}
+ham union images 10015 lesions 7470
+ham lesion overlap train-val 0
+ham lesion overlap train-test 0
+ham lesion overlap val-test 0
+ham dx_type {'histo': 5340, 'follow_up': 3704, 'consensus': 902, 'confocal': 69}
+ham confirm {'histopathology': 5340, 'serial imaging showing no change': 3704, 'single image expert consensus': 902, 'confocal microscopy with consensus dermoscopy': 69}
+train images 1378 patients 822 lesion_keys 1121 dx {3: 553, 2: 507, 1: 146, 4: 141, 0: 31} diagnostic {'BCC': 507, 'ACK': 432, 'NEV': 146, 'SEK': 141, 'SCC': 121, 'MEL': 31}
+val images 460 patients 274 lesion_keys 387 dx {3: 185, 2: 169, 1: 49, 4: 47, 0: 10} diagnostic {'BCC': 169, 'ACK': 152, 'NEV': 49, 'SEK': 47, 'SCC': 33, 'MEL': 10}
+test images 460 patients 277 lesion_keys 383 dx {3: 184, 2: 169, 1: 49, 4: 47, 0: 11} diagnostic {'BCC': 169, 'ACK': 146, 'NEV': 49, 'SEK': 47, 'SCC': 38, 'MEL': 11}
+pad images 2298 patients 1373 lesion_keys 1891 dx {3: 922, 2: 845, 1: 244, 4: 235, 0: 52} diagnostic {'BCC': 845, 'ACK': 730, 'NEV': 244, 'SEK': 235, 'SCC': 192, 'MEL': 52}
+pad patient overlap train-val 0
+pad patient overlap train-test 0
+pad patient overlap val-test 0
+isic_val 193 {1: 123, 4: 22, 0: 21, 2: 15, 3: 8, 6: 3, 5: 1}
+isic_test 1512 {1: 909, 4: 217, 0: 171, 2: 93, 5: 44, 3: 43, 6: 35}
+pad metadata rows 2298 columns ['patient_id', 'lesion_id', 'smoke', 'drink', 'background_father', 'background_mother', 'age', 'pesticide', 'gender', 'skin_cancer_history', 'cancer_history', 'has_piped_water', 'has_sewage_system', 'fitspatrick', 'region', 'diameter_1', 'diameter_2', 'diagnostic', 'itch', 'grew', 'hurt', 'changed', 'bleed', 'elevation', 'img_id', 'biopsed']
+pad meta gender unk_rate 0.3499
+  by diagnostic {'ACK': 0.6123, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.6926, 'SCC': 0.0, 'SEK': 0.8}
+pad meta fitspatrick unk_rate 0.3499
+  by diagnostic {'ACK': 0.6123, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.6926, 'SCC': 0.0, 'SEK': 0.8}
+pad meta diameter_1 unk_rate 0.3499
+  by diagnostic {'ACK': 0.6123, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.6926, 'SCC': 0.0, 'SEK': 0.8}
+pad meta diameter_2 unk_rate 0.3499
+  by diagnostic {'ACK': 0.6123, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.6926, 'SCC': 0.0, 'SEK': 0.8}
+pad meta smoke unk_rate 0.3499
+  by diagnostic {'ACK': 0.6123, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.6926, 'SCC': 0.0, 'SEK': 0.8}
+pad meta drink unk_rate 0.3499
+  by diagnostic {'ACK': 0.6123, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.6926, 'SCC': 0.0, 'SEK': 0.8}
+pad meta biopsed unk_rate 0.0000
+  by diagnostic {'ACK': 0.0, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.0, 'SCC': 0.0, 'SEK': 0.0}
+pad meta grew unk_rate 0.1749
+  by diagnostic {'ACK': 0.0082, 'BCC': 0.3148, 'MEL': 0.2115, 'NEV': 0.1475, 'SCC': 0.3906, 'SEK': 0.034}
+pad meta changed unk_rate 0.1723
+  by diagnostic {'ACK': 0.0027, 'BCC': 0.3148, 'MEL': 0.1731, 'NEV': 0.1475, 'SCC': 0.3906, 'SEK': 0.034}
+pad meta itch unk_rate 0.0026
+  by diagnostic {'ACK': 0.0027, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.0041, 'SCC': 0.0156, 'SEK': 0.0}
+pad meta hurt unk_rate 0.0044
+  by diagnostic {'ACK': 0.0014, 'BCC': 0.0036, 'MEL': 0.0, 'NEV': 0.0205, 'SCC': 0.0052, 'SEK': 0.0}
+pad meta bleed unk_rate 0.0026
+  by diagnostic {'ACK': 0.0, 'BCC': 0.0059, 'MEL': 0.0, 'NEV': 0.0041, 'SCC': 0.0, 'SEK': 0.0}
+pad meta elevation unk_rate 0.0009
+  by diagnostic {'ACK': 0.0, 'BCC': 0.0, 'MEL': 0.0192, 'NEV': 0.0041, 'SCC': 0.0, 'SEK': 0.0}
+pad meta age unk_rate 0.0000
+  by diagnostic {'ACK': 0.0, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.0, 'SCC': 0.0, 'SEK': 0.0}
+pad meta region unk_rate 0.0000
+  by diagnostic {'ACK': 0.0, 'BCC': 0.0, 'MEL': 0.0, 'NEV': 0.0, 'SCC': 0.0, 'SEK': 0.0}
+
+## LR SEARCH COUNTS
+model
+convnext_b         4
+convnext_t         4
+efficientnet_b0    5
+fasternet_t0       5
+mambaout_t         5
+mobilenetv3_l      6
+mobilenetv4_s      4
+mobileone_s1       4
+mobilevit_s        4
+repvit_m0_9        5
+starnet_s2         4
+swinv2_b           4
+swinv2_l           5
+swinv2_t           5
+vim_ti             5
+vmamba_b           4
+vmamba_t           5
+chosen {"convnext_b": 0.0003, "convnext_t": 0.0003, "efficientnet_b0": 0.001, "fasternet_t0": 0.001, "mambaout_t": 3e-05, "mobilenetv3_l": 0.003, "mobilenetv4_s": 0.0003, "mobileone_s1": 0.0003, "mobilevit_s": 0.0001, "repvit_m0_9": 3e-05, "starnet_s2": 0.0001, "swinv2_b": 0.0001, "swinv2_l": 3e-05, "swinv2_t": 3e-05, "vim_ti": 3e-05, "vmamba_b": 0.0001, "vmamba_t": 3e-05}
+
+## HAM TEST PRIMARY
+convnext_b|ConvNeXt-B|CNN|L|n5|bacc 0.830955 sd 0.009364|f1 0.717940|acc 0.809049|auc 0.936052|mal 0.885251|melAUC 0.885606|mel80 0.867857 sd 0.027082|mel90 0.723810|ece 0.398662|uncal 0.405232|prior 0.053094|brier 0.591896|brier_prior 0.226766
+swinv2_l|SwinV2-L|Transformer|XL|n5|bacc 0.811993 sd 0.016184|f1 0.701966|acc 0.809049|auc 0.932138|mal 0.884299|melAUC 0.909976|mel80 0.901190 sd 0.026819|mel90 0.748810|ece 0.375674|uncal 0.393023|prior 0.064924|brier 0.561696|brier_prior 0.208528
+swinv2_b|SwinV2-B|Transformer|L|n5|bacc 0.799944 sd 0.032335|f1 0.669169|acc 0.764737|auc 0.923337|mal 0.871027|melAUC 0.895718|mel80 0.870238 sd 0.035565|mel90 0.713095|ece 0.372054|uncal 0.378911|prior 0.048960|brier 0.607958|brier_prior 0.233418
+convnext_t|ConvNeXt-T|CNN|M|n5|bacc 0.797865 sd 0.012932|f1 0.673434|acc 0.766201|auc 0.924089|mal 0.876099|melAUC 0.887725|mel80 0.853571 sd 0.040063|mel90 0.702381|ece 0.353699|uncal 0.366799|prior 0.056567|brier 0.593905|brier_prior 0.228366
+vmamba_b|VMamba-B|SSM|L|n5|bacc 0.788129 sd 0.026683|f1 0.684332|acc 0.781770|auc 0.910098|mal 0.870204|melAUC 0.893887|mel80 0.873810 sd 0.026419|mel90 0.729762|ece 0.375534|uncal 0.386386|prior 0.045613|brier 0.601587|brier_prior 0.232937
+swinv2_t|SwinV2-T|Transformer|M|n5|bacc 0.785870 sd 0.022982|f1 0.641833|acc 0.743313|auc 0.926120|mal 0.890785|melAUC 0.921466|mel80 0.892857 sd 0.032873|mel90 0.755952|ece 0.310905|uncal 0.334045|prior 0.048977|brier 0.576743|brier_prior 0.216581
+mambaout_t|MambaOut-T|SSM-free control|M|n5|bacc 0.780141 sd 0.014735|f1 0.591849|acc 0.662941|auc 0.939429|mal 0.891255|melAUC 0.918229|mel80 0.869048 sd 0.022272|mel90 0.742857|ece 0.249564|uncal 0.260784|prior 0.038762|brier 0.604292|brier_prior 0.220322
+starnet_s2|StarNet-S2|CNN|S|n5|bacc 0.770957 sd 0.016651|f1 0.594592|acc 0.689288|auc 0.928466|mal 0.874619|melAUC 0.875143|mel80 0.789286 sd 0.058564|mel90 0.602381|ece 0.250693|uncal 0.296986|prior 0.036821|brier 0.559333|brier_prior 0.250422
+fasternet_t0|FasterNet-T0|CNN|S|n5|bacc 0.768278 sd 0.016183|f1 0.584160|acc 0.676780|auc 0.945196|mal 0.894800|melAUC 0.892834|mel80 0.838095 sd 0.011450|mel90 0.644048|ece 0.257298|uncal 0.284364|prior 0.034684|brier 0.601131|brier_prior 0.246778
+mobileone_s1|MobileOne-S1|CNN (reparam)|S|n5|bacc 0.768225 sd 0.010522|f1 0.595822|acc 0.650299|auc 0.943445|mal 0.880260|melAUC 0.889069|mel80 0.805952 sd 0.051823|mel90 0.653571|ece 0.259712|uncal 0.268758|prior 0.035753|brier 0.615971|brier_prior 0.252732
+fasternet_t0_int8|FasterNet-T0 (INT8)|CNN|S|n5|bacc 0.765807 sd 0.010102|f1 0.591949|acc 0.681836|auc 0.944244|mal 0.898994|melAUC 0.895502|mel80 0.835714 sd 0.017149|mel90 0.651190|ece 0.262646|uncal 0.284196|prior 0.037751|brier 0.602191|brier_prior 0.252609
+vmamba_t|VMamba-T|SSM|M|n5|bacc 0.763984 sd 0.029418|f1 0.618325|acc 0.705522|auc 0.921457|mal 0.881863|melAUC 0.910823|mel80 0.872619 sd 0.023283|mel90 0.728571|ece 0.290257|uncal 0.301798|prior 0.045225|brier 0.602432|brier_prior 0.229685
+efficientnet_b0|EfficientNet-B0|CNN|S|n5|bacc 0.748700 sd 0.035547|f1 0.592595|acc 0.641517|auc 0.935575|mal 0.862220|melAUC 0.872994|mel80 0.798810 sd 0.088127|mel90 0.647619|ece 0.243521|uncal 0.251587|prior 0.034709|brier 0.621371|brier_prior 0.251300
+vim_ti|Vim-Ti|SSM|S|n5|bacc 0.746799 sd 0.020998|f1 0.608070|acc 0.692748|auc 0.916692|mal 0.876155|melAUC 0.892665|mel80 0.842857 sd 0.040937|mel90 0.652381|ece 0.306366|uncal 0.312904|prior 0.053581|brier 0.623873|brier_prior 0.254902
+mobilevit_s|MobileViT-S|Transformer|S|n5|bacc 0.737925 sd 0.006481|f1 0.610450|acc 0.694611|auc 0.897959|mal 0.856545|melAUC 0.875128|mel80 0.813095 sd 0.028109|mel90 0.658333|ece 0.296696|uncal 0.318389|prior 0.045949|brier 0.594141|brier_prior 0.257797
+mobileone_s1_int8|MobileOne-S1 (INT8)|CNN (reparam)|S|n5|bacc 0.728485 sd 0.033204|f1 0.587501|acc 0.641251|auc 0.936640|mal 0.871457|melAUC 0.882982|mel80 0.794048 sd 0.053671|mel90 0.640476|ece 0.248101|uncal 0.267809|prior 0.037774|brier 0.616771|brier_prior 0.276563
+repvit_m0_9|RepViT-M0.9|CNN (reparam)|S|n5|bacc 0.726586 sd 0.016035|f1 0.551182|acc 0.638989|auc 0.917036|mal 0.855797|melAUC 0.865988|mel80 0.788095 sd 0.022509|mel90 0.623810|ece 0.234419|uncal 0.265796|prior 0.034304|brier 0.604224|brier_prior 0.269831
+mobilenetv4_s|MobileNetV4-Conv-S|CNN|S|n5|bacc 0.717521 sd 0.027672|f1 0.531247|acc 0.640985|auc 0.918805|mal 0.845546|melAUC 0.856572|mel80 0.760714 sd 0.042383|mel90 0.557143|ece 0.275935|uncal 0.274915|prior 0.055094|brier 0.645071|brier_prior 0.289078
+mobilenetv4_s_int8|MobileNetV4-Conv-S (INT8)|CNN|S|n5|bacc 0.713793 sd 0.020886|f1 0.536945|acc 0.641384|auc 0.910903|mal 0.852279|melAUC 0.862151|mel80 0.765476 sd 0.065015|mel90 0.567857|ece 0.279870|uncal 0.275060|prior 0.053076|brier 0.653656|brier_prior 0.292769
+dermgate2_v5|DermGate-Lite|DermGate (ours)|S|n5|bacc 0.689241 sd 0.016536|f1 0.511413|acc 0.559947|auc 0.910652|mal 0.856537|melAUC 0.877415|mel80 0.802381 sd 0.017557|mel90 0.647619|ece 0.182068|uncal 0.187987|prior 0.044531|brier 0.648384|brier_prior 0.267723
+starnet_s2_int8|StarNet-S2 (INT8)|CNN|S|n5|bacc 0.672909 sd 0.052968|f1 0.512508|acc 0.653493|auc 0.909541|mal 0.844283|melAUC 0.853836|mel80 0.758333 sd 0.056720|mel90 0.571429|ece 0.184698|uncal 0.303173|prior 0.079768|brier 0.562671|brier_prior 0.346262
+mobilenetv3_l|MobileNetV3-L|CNN|S|n5|bacc 0.669395 sd 0.066318|f1 0.488309|acc 0.566334|auc 0.907132|mal 0.847150|melAUC 0.850426|mel80 0.729762 sd 0.125043|mel90 0.545238|ece 0.188778|uncal 0.204661|prior 0.042237|brier 0.660697|brier_prior 0.315660
+dermgate_v5|DermGate-Lite (first run)|DermGate (ours)|S|n5|bacc 0.660313 sd 0.018272|f1 0.463875|acc 0.446840|auc 0.920605|mal 0.862369|melAUC 0.879921|mel80 0.800000 sd 0.021708|mel90 0.636905|ece 0.079494|uncal 0.081922|prior 0.038987|brier 0.676789|brier_prior 0.268940
+efficientnet_b0_int8|EfficientNet-B0 (INT8)|CNN|S|n5|bacc 0.615616 sd 0.044664|f1 0.496886|acc 0.545709|auc 0.875380|mal 0.796123|melAUC 0.827299|mel80 0.703571 sd 0.089523|mel90 0.535714|ece 0.230620|uncal 0.235361|prior 0.052154|brier 0.693368|brier_prior 0.334565
+mobilenetv3_l_int8|MobileNetV3-L (INT8)|CNN|S|n5|bacc 0.608267 sd 0.050158|f1 0.442987|acc 0.516700|auc 0.876825|mal 0.795470|melAUC 0.828513|mel80 0.686905 sd 0.076529|mel90 0.504762|ece 0.187995|uncal 0.189091|prior 0.043936|brier 0.703169|brier_prior 0.359758
+mobilevit_s_int8|MobileViT-S (INT8)|Transformer|S|n5|bacc 0.559386 sd 0.052348|f1 0.409028|acc 0.485828|auc 0.842649|mal 0.662637|melAUC 0.720306|mel80 0.536905 sd 0.041752|mel90 0.378571|ece 0.252492|uncal 0.273626|prior 0.071016|brier 0.770543|brier_prior 0.402354
+repvit_m0_9_int8|RepViT-M0.9 (INT8)|CNN (reparam)|S|n5|bacc 0.476427 sd 0.054885|f1 0.250707|acc 0.311111|auc 0.828597|mal 0.766545|melAUC 0.621978|mel80 0.383333 sd 0.061370|mel90 0.244048|ece 0.078805|uncal 0.122530|prior 0.053625|brier 0.810877|brier_prior 0.431839
+
+## ISIC TEST AND PAD
+--- isic_test
+swinv2_l bacc 0.799929 sd 0.010654 f1 0.728208 auc 0.922196 mel80 0.907602 ece_uncal 0.357366 ece_prior 0.059897 n 5
+swinv2_b bacc 0.774440 sd 0.022142 f1 0.688057 auc 0.913088 mel80 0.888889 ece_uncal 0.335533 ece_prior 0.040818 n 5
+convnext_b bacc 0.771515 sd 0.021022 f1 0.704116 auc 0.903363 mel80 0.854971 ece_uncal 0.370291 ece_prior 0.040834 n 5
+convnext_t bacc 0.763970 sd 0.021401 f1 0.680495 auc 0.909544 mel80 0.872515 ece_uncal 0.330505 ece_prior 0.058355 n 5
+swinv2_t bacc 0.760485 sd 0.024545 f1 0.654645 auc 0.920429 mel80 0.886550 ece_uncal 0.294029 ece_prior 0.040271 n 5
+mambaout_t bacc 0.750203 sd 0.016827 f1 0.617106 auc 0.930440 mel80 0.867836 ece_uncal 0.237590 ece_prior 0.042598 n 5
+vmamba_b bacc 0.748115 sd 0.020666 f1 0.678351 auc 0.897125 mel80 0.885380 ece_uncal 0.348688 ece_prior 0.041192 n 5
+vmamba_t bacc 0.746990 sd 0.017331 f1 0.633065 auc 0.918818 mel80 0.876023 ece_uncal 0.260199 ece_prior 0.043188 n 5
+starnet_s2 bacc 0.728565 sd 0.018094 f1 0.611914 auc 0.916887 mel80 0.815205 ece_uncal 0.276370 ece_prior 0.044134 n 5
+repvit_m0_9 bacc 0.719798 sd 0.011354 f1 0.586660 auc 0.922034 mel80 0.797661 ece_uncal 0.254216 ece_prior 0.037384 n 5
+vim_ti bacc 0.716773 sd 0.019958 f1 0.618210 auc 0.900497 mel80 0.880702 ece_uncal 0.282290 ece_prior 0.049352 n 5
+fasternet_t0 bacc 0.715032 sd 0.019411 f1 0.599917 auc 0.913999 mel80 0.850292 ece_uncal 0.254203 ece_prior 0.044270 n 5
+efficientnet_b0 bacc 0.708651 sd 0.019154 f1 0.608695 auc 0.906105 mel80 0.822222 ece_uncal 0.233864 ece_prior 0.037358 n 5
+fasternet_t0_int8 bacc 0.708551 sd 0.017886 f1 0.600332 auc 0.917855 mel80 0.849123 ece_uncal 0.256388 ece_prior 0.040948 n 5
+mobilevit_s bacc 0.702279 sd 0.009541 f1 0.622199 auc 0.906478 mel80 0.852632 ece_uncal 0.299103 ece_prior 0.045660 n 5
+mobileone_s1 bacc 0.684433 sd 0.015671 f1 0.584767 auc 0.903976 mel80 0.826901 ece_uncal 0.234374 ece_prior 0.042066 n 5
+mobilenetv4_s bacc 0.674147 sd 0.015335 f1 0.560180 auc 0.883816 mel80 0.836257 ece_uncal 0.249980 ece_prior 0.047289 n 5
+mobilenetv4_s_int8 bacc 0.662238 sd 0.015598 f1 0.553143 auc 0.878108 mel80 0.846784 ece_uncal 0.249263 ece_prior 0.051457 n 5
+dermgate2_v5 bacc 0.659360 sd 0.016333 f1 0.510641 auc 0.916502 mel80 0.781287 ece_uncal 0.119186 ece_prior 0.044763 n 5
+mobileone_s1_int8 bacc 0.649512 sd 0.029933 f1 0.570084 auc 0.893086 mel80 0.832749 ece_uncal 0.231971 ece_prior 0.042583 n 5
+mobilenetv3_l bacc 0.635732 sd 0.050551 f1 0.508132 auc 0.880500 mel80 0.790643 ece_uncal 0.175004 ece_prior 0.047109 n 5
+dermgate_v5 bacc 0.634316 sd 0.023772 f1 0.473560 auc 0.921302 mel80 0.787135 ece_uncal 0.069290 ece_prior 0.041532 n 5
+starnet_s2_int8 bacc 0.627457 sd 0.020562 f1 0.524926 auc 0.885669 mel80 0.766082 ece_uncal 0.273777 ece_prior 0.100975 n 5
+efficientnet_b0_int8 bacc 0.589885 sd 0.035357 f1 0.513076 auc 0.856312 mel80 0.766082 ece_uncal 0.204099 ece_prior 0.058551 n 5
+mobilenetv3_l_int8 bacc 0.566879 sd 0.039452 f1 0.468725 auc 0.846389 mel80 0.766082 ece_uncal 0.165246 ece_prior 0.053370 n 5
+mobilevit_s_int8 bacc 0.522562 sd 0.025193 f1 0.431066 auc 0.833280 mel80 0.651462 ece_uncal 0.218230 ece_prior 0.075079 n 5
+repvit_m0_9_int8 bacc 0.461268 sd 0.023707 f1 0.294792 auc 0.841676 mel80 0.486550 ece_uncal 0.096464 ece_prior 0.064829 n 5
+--- pad
+swinv2_l bacc 0.383051 sd 0.013064 f1 0.351333 auc 0.734124 mel80 0.611538 ece_uncal 0.198076 ece_prior 0.434791 n 5
+swinv2_b bacc 0.328971 sd 0.028850 f1 0.309438 auc 0.692162 mel80 0.423077 ece_uncal 0.259247 ece_prior 0.448294 n 5
+vim_ti bacc 0.323691 sd 0.028714 f1 0.297616 auc 0.680369 mel80 0.469231 ece_uncal 0.228347 ece_prior 0.416996 n 5
+vmamba_b bacc 0.308502 sd 0.050639 f1 0.277724 auc 0.670271 mel80 0.411538 ece_uncal 0.231809 ece_prior 0.475400 n 5
+convnext_t bacc 0.303371 sd 0.037312 f1 0.280756 auc 0.672543 mel80 0.415385 ece_uncal 0.274574 ece_prior 0.487332 n 5
+swinv2_t bacc 0.301184 sd 0.036335 f1 0.295738 auc 0.709131 mel80 0.503846 ece_uncal 0.230495 ece_prior 0.426762 n 5
+convnext_b bacc 0.294874 sd 0.040743 f1 0.275920 auc 0.669445 mel80 0.419231 ece_uncal 0.285378 ece_prior 0.485225 n 5
+mambaout_t bacc 0.293242 sd 0.016964 f1 0.256241 auc 0.690978 mel80 0.461538 ece_uncal 0.204397 ece_prior 0.434932 n 5
+mobilenetv4_s_int8 bacc 0.287140 sd 0.043679 f1 0.244266 auc 0.648473 mel80 0.338462 ece_uncal 0.221313 ece_prior 0.456993 n 5
+repvit_m0_9 bacc 0.280926 sd 0.008918 f1 0.261781 auc 0.653443 mel80 0.334615 ece_uncal 0.156884 ece_prior 0.512160 n 5
+mobilenetv4_s bacc 0.274437 sd 0.039482 f1 0.242645 auc 0.648669 mel80 0.311538 ece_uncal 0.224808 ece_prior 0.460568 n 5
+efficientnet_b0_int8 bacc 0.271585 sd 0.088918 f1 0.226365 auc 0.665208 mel80 0.492308 ece_uncal 0.289821 ece_prior 0.439673 n 5
+vmamba_t bacc 0.269811 sd 0.030447 f1 0.257708 auc 0.685293 mel80 0.526923 ece_uncal 0.232466 ece_prior 0.438732 n 5
+efficientnet_b0 bacc 0.260610 sd 0.094115 f1 0.247212 auc 0.681928 mel80 0.380769 ece_uncal 0.288108 ece_prior 0.447226 n 5
+mobileone_s1_int8 bacc 0.253110 sd 0.044714 f1 0.197679 auc 0.640497 mel80 0.361538 ece_uncal 0.356346 ece_prior 0.523856 n 5
+mobilevit_s bacc 0.237352 sd 0.022987 f1 0.238194 auc 0.669582 mel80 0.342308 ece_uncal 0.311047 ece_prior 0.476221 n 5
+starnet_s2 bacc 0.236128 sd 0.024514 f1 0.224987 auc 0.665883 mel80 0.500000 ece_uncal 0.238491 ece_prior 0.488229 n 5
+fasternet_t0_int8 bacc 0.231704 sd 0.037932 f1 0.218207 auc 0.658480 mel80 0.407692 ece_uncal 0.262180 ece_prior 0.427367 n 5
+mobileone_s1 bacc 0.227943 sd 0.030867 f1 0.210156 auc 0.657333 mel80 0.415385 ece_uncal 0.382089 ece_prior 0.512066 n 5
+mobilenetv3_l_int8 bacc 0.220622 sd 0.036321 f1 0.171597 auc 0.622813 mel80 0.300000 ece_uncal 0.309608 ece_prior 0.424743 n 5
+mobilenetv3_l bacc 0.217353 sd 0.039747 f1 0.183458 auc 0.617676 mel80 0.207692 ece_uncal 0.315207 ece_prior 0.441738 n 5
+fasternet_t0 bacc 0.215444 sd 0.028812 f1 0.216207 auc 0.656104 mel80 0.388462 ece_uncal 0.277266 ece_prior 0.439771 n 5
+dermgate2_v5 bacc 0.212856 sd 0.008679 f1 0.216272 auc 0.652849 mel80 0.369231 ece_uncal 0.234887 ece_prior 0.496441 n 5
+dermgate_v5 bacc 0.194923 sd 0.036294 f1 0.203251 auc 0.646884 mel80 0.319231 ece_uncal 0.243614 ece_prior 0.499025 n 5
+repvit_m0_9_int8 bacc 0.188265 sd 0.018634 f1 0.141702 auc 0.611188 mel80 0.334615 ece_uncal 0.227729 ece_prior 0.485792 n 5
+mobilevit_s_int8 bacc 0.177417 sd 0.030626 f1 0.190158 auc 0.655483 mel80 0.361538 ece_uncal 0.349807 ece_prior 0.439801 n 5
+starnet_s2_int8 bacc 0.150179 sd 0.043499 f1 0.176390 auc 0.642840 mel80 0.334615 ece_uncal 0.242013 ece_prior 0.591125 n 5
+--- ham_val
+swinv2_l bacc 0.813036 sd 0.007405 f1 0.696433 auc 0.927110 mel80 0.904762 ece_uncal 0.385466 ece_prior 0.062013 n 5
+swinv2_b bacc 0.778680 sd 0.022789 f1 0.659365 auc 0.900913 mel80 0.865476 ece_uncal 0.376945 ece_prior 0.044473 n 5
+convnext_b bacc 0.775449 sd 0.003882 f1 0.677301 auc 0.903462 mel80 0.870238 ece_uncal 0.407700 ece_prior 0.047925 n 5
+vmamba_b bacc 0.765250 sd 0.012482 f1 0.668613 auc 0.887480 mel80 0.879762 ece_uncal 0.385754 ece_prior 0.045233 n 5
+convnext_t bacc 0.765178 sd 0.015431 f1 0.667901 auc 0.889349 mel80 0.877381 ece_uncal 0.373935 ece_prior 0.055738 n 5
+swinv2_t bacc 0.754726 sd 0.017672 f1 0.621770 auc 0.905722 mel80 0.891667 ece_uncal 0.335500 ece_prior 0.048088 n 5
+mambaout_t bacc 0.747571 sd 0.014260 f1 0.589204 auc 0.908833 mel80 0.873810 ece_uncal 0.275673 ece_prior 0.042071 n 5
+vmamba_t bacc 0.747457 sd 0.018623 f1 0.610344 auc 0.898432 mel80 0.870238 ece_uncal 0.304518 ece_prior 0.046026 n 5
+starnet_s2 bacc 0.747043 sd 0.010861 f1 0.594242 auc 0.914136 mel80 0.813095 ece_uncal 0.315246 ece_prior 0.038073 n 5
+efficientnet_b0 bacc 0.728517 sd 0.025580 f1 0.591393 auc 0.908900 mel80 0.782143 ece_uncal 0.263018 ece_prior 0.044438 n 5
+repvit_m0_9 bacc 0.727268 sd 0.016661 f1 0.555913 auc 0.911710 mel80 0.825000 ece_uncal 0.274006 ece_prior 0.031407 n 5
+vim_ti bacc 0.725837 sd 0.022564 f1 0.610550 auc 0.877233 mel80 0.853571 ece_uncal 0.325349 ece_prior 0.047331 n 5
+mobilevit_s bacc 0.718777 sd 0.019896 f1 0.597501 auc 0.885848 mel80 0.820238 ece_uncal 0.323150 ece_prior 0.046838 n 5
+fasternet_t0 bacc 0.718589 sd 0.017998 f1 0.573380 auc 0.902785 mel80 0.813095 ece_uncal 0.283300 ece_prior 0.036825 n 5
+mobileone_s1 bacc 0.717008 sd 0.012751 f1 0.585264 auc 0.914890 mel80 0.795238 ece_uncal 0.266471 ece_prior 0.043765 n 5
+fasternet_t0_int8 bacc 0.712315 sd 0.024421 f1 0.577323 auc 0.898881 mel80 0.808333 ece_uncal 0.286199 ece_prior 0.035463 n 5
+mobilenetv4_s bacc 0.684600 sd 0.013829 f1 0.538790 auc 0.881791 mel80 0.770238 ece_uncal 0.284237 ece_prior 0.047300 n 5
+dermgate2_v5 bacc 0.681885 sd 0.016483 f1 0.499151 auc 0.916451 mel80 0.830952 ece_uncal 0.191737 ece_prior 0.041164 n 5
+mobilenetv4_s_int8 bacc 0.672643 sd 0.023178 f1 0.534402 auc 0.876763 mel80 0.778571 ece_uncal 0.286852 ece_prior 0.044258 n 5
+mobilenetv3_l bacc 0.658118 sd 0.055285 f1 0.494372 auc 0.890940 mel80 0.779762 ece_uncal 0.205893 ece_prior 0.045149 n 5
+dermgate_v5 bacc 0.651271 sd 0.016062 f1 0.456600 auc 0.914287 mel80 0.836905 ece_uncal 0.091020 ece_prior 0.037914 n 5
+mobileone_s1_int8 bacc 0.648708 sd 0.038025 f1 0.564954 auc 0.898325 mel80 0.802381 ece_uncal 0.265042 ece_prior 0.037803 n 5
+starnet_s2_int8 bacc 0.633278 sd 0.043177 f1 0.496734 auc 0.878369 mel80 0.747619 ece_uncal 0.300324 ece_prior 0.071020 n 5
+mobilenetv3_l_int8 bacc 0.605191 sd 0.030301 f1 0.455749 auc 0.864869 mel80 0.782143 ece_uncal 0.195484 ece_prior 0.045147 n 5
+efficientnet_b0_int8 bacc 0.586777 sd 0.042881 f1 0.498132 auc 0.858557 mel80 0.733333 ece_uncal 0.239591 ece_prior 0.046274 n 5
+mobilevit_s_int8 bacc 0.545246 sd 0.033506 f1 0.415521 auc 0.836496 mel80 0.646429 ece_uncal 0.257787 ece_prior 0.054748 n 5
+repvit_m0_9_int8 bacc 0.456940 sd 0.029130 f1 0.261793 auc 0.829402 mel80 0.500000 ece_uncal 0.118727 ece_prior 0.062193 n 5
+
+## VAL BACC FOR COMPARATOR
+best prereg on val swinv2_l 0.813036
+tier S val mobilenetv3_l 0.6581, efficientnet_b0 0.7285, mobilevit_s 0.7188, vim_ti 0.7258
+tier M val convnext_t 0.7652, swinv2_t 0.7547, vmamba_t 0.7475, mambaout_t 0.7476
+tier L val convnext_b 0.7754, swinv2_b 0.7787, vmamba_b 0.7653
+
+## HYPOTHESES
+  hypothesis tier              model      comparator       metric      diff     ci_lo     ci_hi     p  margin supported
+          H1    S             vim_ti efficientnet_b0         bacc -0.001900 -0.031571  0.025759 0.927    0.02     False
+          H1    M           vmamba_t      convnext_t         bacc -0.033881 -0.057258 -0.011436 0.005    0.02     False
+          H1    L           vmamba_b        swinv2_b         bacc -0.011815 -0.028918  0.005204 0.170    0.02     False
+          H2    - mobilenetv3_l_int8        swinv2_l mel_sens@0.8 -0.214286 -0.263270 -0.166281 0.000    0.05     False
+          H2    - mobilenetv3_l_int8        swinv2_l mel_sens@0.9 -0.244048 -0.300586 -0.187133 0.000    0.05     False
+H2-secondary    - mobilenetv3_l_int8        swinv2_l         bacc -0.203726 -0.229795 -0.176006 0.000     NaN       NaN
+
+## EFFICIENCY
+mobilenetv3_l params 4.211 fp32MB 16.06 gflops 0.224 gpu32 5.09 gpu16 5.20 cpu1 17.04 cpuAll 11.57 thr 12050.1 J 0.0171 W 205.8 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+efficientnet_b0 params 4.017 fp32MB 15.32 gflops 0.398 gpu32 6.26 gpu16 6.34 cpu1 28.53 cpuAll 14.93 thr 9776.9 J 0.0309 W 302.4 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+mobilevit_s params 4.942 fp32MB 18.85 gflops 1.441 gpu32 7.36 gpu16 9.25 cpu1 68.48 cpuAll 22.31 thr 2767.2 J 0.0998 W 276.1 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+vim_ti params 6.956 fp32MB 26.54 gflops 1.823 gpu32 33.53 gpu16 38.51 cpu1 919.27 cpuAll 816.93 thr 1612.5 J 0.1694 W 273.2 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+convnext_t params 27.826 fp32MB 106.15 gflops 4.470 gpu32 4.47 gpu16 5.26 cpu1 106.94 cpuAll 18.85 thr 3991.8 J 0.0874 W 349.0 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+swinv2_t params 27.584 fp32MB 105.22 gflops 4.521 gpu32 12.12 gpu16 13.80 cpu1 162.92 cpuAll 32.93 thr 2324.1 J 0.1477 W 343.4 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+vmamba_t params 29.485 fp32MB 112.48 gflops 4.905 gpu32 17.24 gpu16 19.31 cpu1 805.71 cpuAll 642.22 thr 1845.0 J 0.1846 W 340.6 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+mambaout_t params 24.256 fp32MB 92.53 gflops 4.484 gpu32 5.02 gpu16 5.46 cpu1 117.90 cpuAll 21.19 thr 3049.8 J 0.1057 W 322.4 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+convnext_b params 87.574 fp32MB 334.07 gflops 15.383 gpu32 8.39 gpu16 9.69 cpu1 327.20 cpuAll 49.83 thr 1812.7 J 0.1820 W 329.9 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+swinv2_b params 86.901 fp32MB 331.50 gflops 15.502 gpu32 23.86 gpu16 27.12 cpu1 447.30 cpuAll 78.73 thr 1091.2 J 0.2963 W 323.4 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+vmamba_b params 87.540 fp32MB 333.94 gflops 15.358 gpu32 24.92 gpu16 28.96 cpu1 1756.34 cpuAll 1171.23 thr 641.0 J 0.5155 W 330.4 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+repvit_m0_9 params 4.685 fp32MB 17.87 gflops 0.815 gpu32 5.13 gpu16 5.36 cpu1 28.93 cpuAll 17.44 thr 11712.3 J 0.0217 W 253.9 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+mobileone_s1 params 3.493 fp32MB 13.32 gflops 0.824 gpu32 2.23 gpu16 2.47 cpu1 24.02 cpuAll 9.78 thr 16216.2 J 0.0158 W 255.6 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+mobilenetv4_s params 2.502 fp32MB 9.54 gflops 0.189 gpu32 4.27 gpu16 4.36 cpu1 11.22 cpuAll 8.88 thr 14932.4 J 0.0135 W 201.5 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+starnet_s2 params 3.427 fp32MB 13.07 gflops 0.547 gpu32 3.88 gpu16 3.96 cpu1 20.44 cpuAll 11.77 thr 13690.9 J 0.0261 W 357.2 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+fasternet_t0 params 2.633 fp32MB 10.05 gflops 0.337 gpu32 3.14 gpu16 3.34 cpu1 12.21 cpuAll 8.25 thr 18481.4 J 0.0108 W 199.2 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-1K
+swinv2_l params 195.214 fp32MB 744.68 gflops 36.054 gpu32 21.75 gpu16 25.01 cpu1 1006.77 cpuAll 120.10 thr 362.6 J 0.9138 W 331.4 threads 16 gpu NVIDIA L40S cpu Intel(R) Xeon(R) Gold 6430 pre IN-22K
+
+## ORT
+          model  ort_fp32_ms_1thread  ort_fp32_ms_allthreads  ort_int8_ms_1thread  ort_int8_ms_allthreads
+  mobilenetv3_l              6.29840                 2.33955              7.54790                 3.74360
+efficientnet_b0             13.41895                 5.05445             13.27795                 6.15160
+    mobilevit_s             35.67730                10.22535             67.73695                60.51495
+         vim_ti           1142.69070              1099.70695                  NaN                     NaN
+     convnext_t             98.77440                15.11285             49.22695                17.61630
+       swinv2_t            138.85945                38.49515            151.97980                64.66150
+       vmamba_t           2255.16590              2211.21795                  NaN                     NaN
+     mambaout_t            104.38420                18.25905             52.46965                21.43860
+     convnext_b            304.84695                34.66315                  NaN                     NaN
+       swinv2_b            390.29150                77.75570                  NaN                     NaN
+       vmamba_b           7478.94435              7354.65120                  NaN                     NaN
+    repvit_m0_9             17.25020                 4.87895             13.84675                 7.52585
+   mobileone_s1                  NaN                     NaN                  NaN                     NaN
+  mobilenetv4_s              3.51385                 1.00665              2.46765                 1.00245
+     starnet_s2                  NaN                     NaN                  NaN                     NaN
+   fasternet_t0              7.41070                 2.37445              5.63405                 3.47295
+       swinv2_l            777.41365               114.83815                  NaN                     NaN
+
+## EXPORT
+          model  seed             onnx_export  export_s  onnx_fp32_MB  ort_max_abs_diff  ort_argmax_agree                                                                                                                                                                             int8  onnx_int8_MB  int8_argmax_agree_fp32
+  mobilenetv3_l     0                      ok  0.756295     16.051444          0.000003               1.0                                                                                                                                                                               ok      4.483592                0.765625
+efficientnet_b0     0                      ok  0.981257     15.297638          0.000004               1.0                                                                                                                                                                               ok      4.594313                0.703125
+    mobilevit_s     0                      ok  1.129626     19.030247          0.000012               1.0                                                                                                                                                                               ok      5.559779                0.546875
+         vim_ti     0 failed: timeout > 2400s       NaN           NaN               NaN               NaN                                                                                                                                                                              NaN           NaN                     NaN
+     convnext_t     0                      ok  1.930811    106.220110          0.000005               1.0                                                                                                                                                                               ok     27.216574                0.218750
+       swinv2_t     0                      ok  3.581336    106.699308          0.000004               1.0                                                                                                                                                                               ok     27.972402                0.859375
+       vmamba_t     0 failed: timeout > 2400s       NaN           NaN               NaN               NaN                                                                                                                                                                              NaN           NaN                     NaN
+     mambaout_t     0                      ok  2.371068     92.612466          0.000007               1.0                                                                                                                                                                               ok     23.930460                0.421875
+     convnext_b     0                      ok  6.027780    334.211452          0.000003               1.0             failed: Fail: [ONNXRuntimeError] : 1 : FAIL : Non-zero status code returned while running MatMul node. Name:'/stages/stages.2/blocks/blocks.21/mlp/fc1/MatMul' Statu           NaN                     NaN
+       swinv2_b     0                      ok 10.520714    333.796205          0.000007               1.0 failed: RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Mul node. Name:'/layers/layers.2/blocks.1/mlp/act/Mul' Status           NaN                     NaN
+       vmamba_b     0 failed: timeout > 2400s       NaN           NaN               NaN               NaN                                                                                                                                                                              NaN           NaN                     NaN
+    repvit_m0_9     0                      ok  1.697162     17.973856          0.000005               1.0                                                                                                                                                                               ok      5.257071                0.437500
+   mobileone_s1     0                      ok  0.904938     13.347414          0.000004               1.0                                                                                                                                                                               ok      3.652748                0.875000
+  mobilenetv4_s     0                      ok  0.827014      9.518518          0.000003               1.0                                                                                                                                                                               ok      2.663813                0.859375
+     starnet_s2     0                      ok  0.713027     13.079601          0.000009               1.0                                                                                                                                                                               ok      3.653702                0.703125
+   fasternet_t0     0                      ok  0.633010     10.073398          0.000004               1.0                                                                                                                                                                               ok      2.811419                0.921875
+       swinv2_l     0                      ok 14.937445    749.174706          0.000008               1.0 failed: RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Squeeze node. Name:'/layers/layers.0/blocks.0/attn/Squeeze_2'           NaN                     NaN
+
+## PAD6 FROM LOGITS AND META
+student_fasternet_rep_s0 logit 0.611966 meta_bacc 0.6119664065402651 int8 0.6258071685570831 MB 2.810185432434082 fold 1.6689300537109375e-06 counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_fasternet_rep_s1 logit 0.682315 meta_bacc 0.6823152215968186 int8 0.6792070931079923 MB 2.810183525085449 fold 1.6093254089355469e-06 counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_fasternet_rep_s2 logit 0.601694 meta_bacc 0.6016938844219252 int8 0.6037951123024129 MB 2.810183525085449 fold 1.7285346984863281e-06 counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_fasternet_rep_s3 logit 0.585760 meta_bacc 0.5857602225796381 int8 0.5857941400406345 MB 2.8101844787597656 fold 1.0728836059570312e-06 counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_fasternet_rep_s4 logit 0.596717 meta_bacc 0.5967169366511668 int8 0.5767599298316997 MB 2.810182571411133 fold 1.3113021850585938e-06 counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv3_l_s0 logit 0.640698 meta_bacc 0.6406983323963436 int8 0.566618570275098 MB 4.482353210449219 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv3_l_s1 logit 0.681892 meta_bacc 0.6818918002376279 int8 0.6313897660060778 MB 4.482355117797852 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv3_l_s2 logit 0.603408 meta_bacc 0.6034084284132032 int8 0.5569366271002797 MB 4.482353210449219 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv3_l_s3 logit 0.560668 meta_bacc 0.5606677020671645 int8 0.5973251274066368 MB 4.482349395751953 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv3_l_s4 logit 0.615283 meta_bacc 0.6152827219780216 int8 0.5862341479032271 MB 4.482351303100586 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv4_s_s0 logit 0.636060 meta_bacc 0.6360595206512211 int8 0.6183385923310359 MB 2.6625804901123047 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv4_s_s1 logit 0.625435 meta_bacc 0.6254352863224212 int8 0.6200084008674888 MB 2.662578582763672 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv4_s_s2 logit 0.657079 meta_bacc 0.6570790004449681 int8 0.6254704078238403 MB 2.662576675415039 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv4_s_s3 logit 0.609190 meta_bacc 0.6091895667488546 int8 0.6129938157473394 MB 2.6625776290893555 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+student_mobilenetv4_s_s4 logit 0.647964 meta_bacc 0.6479638709786838 int8 0.649236327945943 MB 2.6625776290893555 fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+teacher_convnext_t_s0 logit 0.669900 meta_bacc None int8 None MB None fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+teacher_convnext_t_s1 logit 0.688828 meta_bacc None int8 None MB None fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+teacher_convnext_t_s2 logit 0.681662 meta_bacc None int8 None MB None fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+teacher_convnext_t_s3 logit 0.634534 meta_bacc None int8 None MB None fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+teacher_convnext_t_s4 logit 0.668328 meta_bacc None int8 None MB None fold None counts {0: 146, 1: 169, 2: 11, 3: 49, 4: 38, 5: 47}
+GROUP teacher fp32 logit mean 0.668650 sd 0.020869 n 5 seeds [0.6699, 0.688828, 0.681662, 0.634534, 0.668328]
+GROUP fasternet fp32 logit mean 0.615691 sd 0.038420 n 5 seeds [0.611966, 0.682315, 0.601694, 0.58576, 0.596717]
+GROUP fasternet int8 mean 0.614273 sd 0.040858 seeds [0.625807, 0.679207, 0.603795, 0.585794, 0.57676] MB [2.810185432434082, 2.810183525085449, 2.810183525085449, 2.8101844787597656, 2.810182571411133]
+GROUP mobilenetv4 fp32 logit mean 0.635145 sd 0.018803 n 5 seeds [0.63606, 0.625435, 0.657079, 0.60919, 0.647964]
+GROUP mobilenetv4 int8 mean 0.625210 sd 0.014150 seeds [0.618339, 0.620008, 0.62547, 0.612994, 0.649236] MB [2.6625804901123047, 2.662578582763672, 2.662576675415039, 2.6625776290893555, 2.6625776290893555]
+GROUP mobilenetv3 fp32 logit mean 0.620390 sd 0.044934 n 5 seeds [0.640698, 0.681892, 0.603408, 0.560668, 0.615283]
+GROUP mobilenetv3 int8 mean 0.587701 sd 0.029131 seeds [0.566619, 0.63139, 0.556937, 0.597325, 0.586234] MB [4.482353210449219, 4.482355117797852, 4.482353210449219, 4.482349395751953, 4.482351303100586]
+
+## VISIT
+clean teacher s0 epoch -1 image 0.669900 fused 0.669900 int8 None int8_fused None lesion_i 0.6463220983193345 lesion_f 0.6463220983193345 agree 1.0
+clean teacher s1 epoch 31 image 0.688828 fused 0.723001 int8 None int8_fused None lesion_i 0.6729816259462219 lesion_f 0.7202874360876467 agree 1.0
+clean teacher s2 epoch 9 image 0.681662 fused 0.688367 int8 None int8_fused None lesion_i 0.6716709740202765 lesion_f 0.6846729003645297 agree 1.0
+clean teacher s3 epoch 4 image 0.634534 fused 0.634234 int8 None int8_fused None lesion_i 0.6251795727743346 lesion_f 0.6248007848955467 agree 1.0
+clean teacher s4 epoch -1 image 0.668328 fused 0.668328 int8 None int8_fused None lesion_i 0.6486718993036446 lesion_f 0.6486718993036446 agree 1.0
+clean student s0 epoch 8 image 0.636060 fused 0.644011 int8 0.6183385923310359 int8_fused 0.6389240115176736 lesion_i 0.638979556023515 lesion_f 0.6379020196702482 agree 1.0
+clean student s1 epoch -1 image 0.625435 fused 0.625435 int8 0.6200084008674888 int8_fused 0.6200084008674888 lesion_i 0.6092478483173404 lesion_f 0.6092478483173404 agree 1.0
+clean student s2 epoch 7 image 0.657079 fused 0.680380 int8 0.6254704078238403 int8_fused 0.6516069199068791 lesion_i 0.6354003645297407 lesion_f 0.6576869311700847 agree 1.0
+clean student s3 epoch -1 image 0.609190 fused 0.609190 int8 0.6129938157473394 int8_fused 0.6129938157473394 lesion_i 0.5971695103177072 lesion_f 0.5971695103177072 agree 1.0
+clean student s4 epoch -1 image 0.647964 fused 0.647964 int8 0.649236327945943 int8_fused 0.649236327945943 lesion_i 0.6349251597310297 lesion_f 0.6349251597310297 agree 1.0
+leak teacher s0 epoch -1 image 0.669900 fused 0.669900 int8 None int8_fused None lesion_i 0.6463220983193345 lesion_f 0.6463220983193345 agree 1.0
+leak teacher s1 epoch 8 image 0.688828 fused 0.703030 int8 None int8_fused None lesion_i 0.6729816259462219 lesion_f 0.6989661354263882 agree 1.0
+leak teacher s2 epoch 14 image 0.681662 fused 0.700711 int8 None int8_fused None lesion_i 0.6716709740202765 lesion_f 0.6964442397122049 agree 1.0
+leak teacher s3 epoch 11 image 0.634534 fused 0.645169 int8 None int8_fused None lesion_i 0.6251795727743346 lesion_f 0.6560915153110468 agree 1.0
+leak teacher s4 epoch -1 image 0.668328 fused 0.668328 int8 None int8_fused None lesion_i 0.6486718993036446 lesion_f 0.6486718993036446 agree 1.0
+leak student s0 epoch 19 image 0.636060 fused 0.647063 int8 0.6183385923310359 int8_fused 0.652706988098552 lesion_i 0.638979556023515 lesion_f 0.645198497212185 agree 1.0
+leak student s1 epoch -1 image 0.625435 fused 0.625435 int8 0.6200084008674888 int8_fused 0.6200084008674888 lesion_i 0.6092478483173404 lesion_f 0.6092478483173404 agree 1.0
+leak student s2 epoch 14 image 0.657079 fused 0.698540 int8 0.6254704078238403 int8_fused 0.6793924236235679 lesion_i 0.6354003645297407 lesion_f 0.6876348042148254 agree 1.0
+leak student s3 epoch 23 image 0.609190 fused 0.613913 int8 0.6129938157473394 int8_fused 0.6348499072207852 lesion_i 0.5971695103177072 lesion_f 0.6015715858240207 agree 1.0
+leak student s4 epoch -1 image 0.647964 fused 0.647964 int8 0.649236327945943 int8_fused 0.649236327945943 lesion_i 0.6349251597310297 lesion_f 0.6349251597310297 agree 1.0
+VISIT clean teacher image mean 0.668650 sd 0.020869 n 5 best_epoch_-1 2 values [0.6699, 0.688828, 0.681662, 0.634534, 0.668328]
+VISIT clean teacher fused mean 0.676766 sd 0.032402 n 5 best_epoch_-1 2 values [0.6699, 0.723001, 0.688367, 0.634234, 0.668328]
+VISIT clean teacher lesion_image mean 0.652965 sd 0.019907 n 5 best_epoch_-1 2 values [0.646322, 0.672982, 0.671671, 0.62518, 0.648672]
+VISIT clean teacher lesion_fused mean 0.664951 sd 0.037667 n 5 best_epoch_-1 2 values [0.646322, 0.720287, 0.684673, 0.624801, 0.648672]
+VISIT clean student image mean 0.635145 sd 0.018803 n 5 best_epoch_-1 3 values [0.63606, 0.625435, 0.657079, 0.60919, 0.647964]
+VISIT clean student fused mean 0.641396 sd 0.026748 n 5 best_epoch_-1 3 values [0.644011, 0.625435, 0.68038, 0.60919, 0.647964]
+VISIT clean student int8 mean 0.625210 sd 0.014150 n 5 best_epoch_-1 3 values [0.618339, 0.620008, 0.62547, 0.612994, 0.649236]
+VISIT clean student int8_fused mean 0.634554 sd 0.017334 n 5 best_epoch_-1 3 values [0.638924, 0.620008, 0.651607, 0.612994, 0.649236]
+VISIT clean student lesion_image mean 0.623144 sd 0.018759 n 5 best_epoch_-1 3 values [0.63898, 0.609248, 0.6354, 0.59717, 0.634925]
+VISIT clean student lesion_fused mean 0.627386 sd 0.024123 n 5 best_epoch_-1 3 values [0.637902, 0.609248, 0.657687, 0.59717, 0.634925]
+VISIT leak teacher image mean 0.668650 sd 0.020869 n 5 best_epoch_-1 2 values [0.6699, 0.688828, 0.681662, 0.634534, 0.668328]
+VISIT leak teacher fused mean 0.677428 sd 0.024381 n 5 best_epoch_-1 2 values [0.6699, 0.70303, 0.700711, 0.645169, 0.668328]
+VISIT leak teacher lesion_image mean 0.652965 sd 0.019907 n 5 best_epoch_-1 2 values [0.646322, 0.672982, 0.671671, 0.62518, 0.648672]
+VISIT leak teacher lesion_fused mean 0.669299 sd 0.026196 n 5 best_epoch_-1 2 values [0.646322, 0.698966, 0.696444, 0.656092, 0.648672]
+VISIT leak student image mean 0.635145 sd 0.018803 n 5 best_epoch_-1 2 values [0.63606, 0.625435, 0.657079, 0.60919, 0.647964]
+VISIT leak student fused mean 0.646583 sd 0.032466 n 5 best_epoch_-1 2 values [0.647063, 0.625435, 0.69854, 0.613913, 0.647964]
+VISIT leak student int8 mean 0.625210 sd 0.014150 n 5 best_epoch_-1 2 values [0.618339, 0.620008, 0.62547, 0.612994, 0.649236]
+VISIT leak student int8_fused mean 0.647239 sd 0.022151 n 5 best_epoch_-1 2 values [0.652707, 0.620008, 0.679392, 0.63485, 0.649236]
+VISIT leak student lesion_image mean 0.623144 sd 0.018759 n 5 best_epoch_-1 2 values [0.63898, 0.609248, 0.6354, 0.59717, 0.634925]
+VISIT leak student lesion_fused mean 0.635716 sd 0.034105 n 5 best_epoch_-1 2 values [0.645198, 0.609248, 0.687635, 0.601572, 0.634925]
+
+## ISIC2024
+s0 n 60970 pos 54 T pauc 0.154652 auc 0.934387 S pauc 0.123686 auc 0.896795 Q pauc 0.123794 auc 0.895136 MB 2.657626152038574
+  recall T {'MEL': 0.7727272727272727, 'MEL_n': 22, 'BCC': 0.8333333333333334, 'BCC_n': 24, 'SCC': 0.75, 'SCC_n': 8, 'benign_specificity': 0.9043929345327992}
+s1 n 60970 pos 54 T pauc 0.152405 auc 0.931180 S pauc 0.140035 auc 0.916363 Q pauc 0.140261 auc 0.917621 MB 2.6576337814331055
+  recall T {'MEL': 0.9090909090909091, 'MEL_n': 22, 'BCC': 0.9166666666666666, 'BCC_n': 24, 'SCC': 0.875, 'SCC_n': 8, 'benign_specificity': 0.8356261080832622}
+s2 n 60970 pos 54 T pauc 0.144064 auc 0.926463 S pauc 0.156487 auc 0.936125 Q pauc 0.155173 auc 0.933735 MB 2.6576318740844727
+  recall T {'MEL': 0.7272727272727273, 'MEL_n': 22, 'BCC': 0.8333333333333334, 'BCC_n': 24, 'SCC': 0.875, 'SCC_n': 8, 'benign_specificity': 0.8784063300282356}
+s3 n 60970 pos 54 T pauc 0.155576 auc 0.933339 S pauc 0.154369 auc 0.927537 Q pauc 0.151744 auc 0.923241 MB 2.65762996673584
+  recall T {'MEL': 0.9545454545454546, 'MEL_n': 22, 'BCC': 0.8333333333333334, 'BCC_n': 24, 'SCC': 0.875, 'SCC_n': 8, 'benign_specificity': 0.8447698470024296}
+s4 n 60970 pos 54 T pauc 0.132848 auc 0.911655 S pauc 0.143245 auc 0.919565 Q pauc 0.149296 auc 0.924488 MB 2.657632827758789
+  recall T {'MEL': 0.7727272727272727, 'MEL_n': 22, 'BCC': 0.75, 'BCC_n': 24, 'SCC': 0.875, 'SCC_n': 8, 'benign_specificity': 0.9018484470418281}
+ISIC t_pauc mean 0.147909 sd 0.009567 values [0.154652, 0.152405, 0.144064, 0.155576, 0.132848]
+ISIC t_auc mean 0.927405 sd 0.009316 values [0.934387, 0.93118, 0.926463, 0.933339, 0.911655]
+ISIC s_pauc mean 0.143564 sd 0.013148 values [0.123686, 0.140035, 0.156487, 0.154369, 0.143245]
+ISIC s_auc mean 0.919277 sd 0.014715 values [0.896795, 0.916363, 0.936125, 0.927537, 0.919565]
+ISIC q_pauc mean 0.144053 sd 0.012601 values [0.123794, 0.140261, 0.155173, 0.151744, 0.149296]
+ISIC q_auc mean 0.918844 sd 0.014461 values [0.895136, 0.917621, 0.933735, 0.923241, 0.924488]
+ISIC t_bacc mean 0.853171 sd 0.015490 values [0.850345, 0.871517, 0.837351, 0.866829, 0.839813]
+ISIC s_bacc mean 0.842220 sd 0.015353 values [0.836993, 0.852407, 0.842845, 0.859375, 0.81948]
+ISIC q_bacc mean 0.832079 sd 0.020374 values [0.831353, 0.840151, 0.844396, 0.847243, 0.797251]
+ISIC patients {'train': 730, 'val': 156, 'test': 156} pos_patients 259 neg_patients 783
+ISIC counts {"train:BENIGN": 284115, "test:BENIGN": 60916, "val:BENIGN": 55521, "train:SCC": 62, "test:BCC": 24, "train:BCC": 98, "train:MEL": 115, "val:BCC": 41, "test:MEL": 22, "val:MEL": 20, "test:SCC": 8, "val:SCC": 3}
+
+## FM
+     model task        C  val_bacc  dim  pad_test_bacc                            pad_test_ci95  pad_test_n  ham_test_bacc                            ham_test_ci95  ham_test_n  isic_test_bacc                           isic_test_ci95  isic_test_n  pad_bacc                                  pad_ci95  pad_n
+  dinov2_l pad6 0.003162  0.594656 1024       0.632547 [0.5636843065113953, 0.6941877146608634]       460.0            NaN                                      NaN         NaN             NaN                                      NaN          NaN       NaN                                       NaN    NaN
+  dinov2_l ham7 0.003162  0.678339 1024            NaN                                      NaN         NaN       0.716237 [0.6724168030294164, 0.7601498974259813]      1503.0        0.673984  [0.6327153375972978, 0.714163721726097]       1512.0  0.376721  [0.3581893665420794, 0.3937905440693739] 2298.0
+  dinov3_l pad6 0.010000  0.640930 1024       0.680306 [0.6192062574931292, 0.7405869086130931]       460.0            NaN                                      NaN         NaN             NaN                                      NaN          NaN       NaN                                       NaN    NaN
+  dinov3_l ham7 0.031623  0.685892 1024            NaN                                      NaN         NaN       0.700320 [0.6560459330645668, 0.7461212720249564]      1503.0        0.690924 [0.6495909780946596, 0.7320790656740115]       1512.0  0.386595 [0.35884494368556086, 0.4147153871780269] 2298.0
+     monet pad6 0.100000  0.665728  768       0.581127 [0.5139679440935851, 0.6467525811897142]       460.0            NaN                                      NaN         NaN             NaN                                      NaN          NaN       NaN                                       NaN    NaN
+     monet ham7 0.010000  0.734318  768            NaN                                      NaN         NaN       0.757344 [0.7137894684142518, 0.7992259011594509]      1503.0        0.738201 [0.6969442973100625, 0.7756810762954345]       1512.0  0.317209  [0.2973376358414323, 0.3395347792083132] 2298.0
+biomedclip pad6 0.010000  0.632555  512       0.596389 [0.5340638717849413, 0.6573010544894294]       460.0            NaN                                      NaN         NaN             NaN                                      NaN          NaN       NaN                                       NaN    NaN
+biomedclip ham7 0.003162  0.594713  512            NaN                                      NaN         NaN       0.646411 [0.5999917689429127, 0.6941215004835817]      1503.0        0.685215   [0.64733054432804, 0.7217047170964414]       1512.0  0.231735 [0.20347640286700006, 0.2594538261246112] 2298.0
+
+## DERMGATE2 HAM
+                  variant      set  n_seeds  bacc_mean  macro_f1_mean  macro_auc_mean  mel_sens@0.8_mean  malignant_auc_mean  ece_prior_ts_mean  bacc_sd
+              V0 backbone ham_test        5   0.726586       0.551182        0.917036           0.788095            0.855797           0.034304 0.014342
+                  V1 +DGX ham_test        5   0.673550       0.485753        0.914061           0.791667            0.871953           0.034030 0.019010
+   V2 +DGX causal (1-dir) ham_test        5   0.658171       0.461651        0.919550           0.773810            0.875592           0.036316 0.020792
+             V3 +DGX +SSM ham_test        5   0.704911       0.575436        0.887256           0.795238            0.854511           0.042103 0.010757
+              V4 +DGX +KD ham_test        5   0.670062       0.496343        0.914460           0.803571            0.873001           0.041055 0.029969
+V5 DermGate-Lite (staged) ham_test        5   0.689241       0.511413        0.910652           0.802381            0.856537           0.044531 0.014790
+  V5-image (stage 1 only) ham_test        5   0.671113       0.493008        0.912598           0.807143            0.871178           0.044752 0.017281
+   V5-meta (stage 2 only) ham_test        5   0.358153       0.101373        0.782590           0.438095            0.777655           0.046169 0.008346
+      V6 joint end-to-end ham_test        5   0.690650       0.524845        0.919104           0.823810            0.868359           0.051567 0.021742
+    V7 staged w/o warm-up ham_test        5   0.674479       0.496484        0.914851           0.786905            0.854084           0.037837 0.026676
+    V8 late concatenation ham_test        5   0.673465       0.489954        0.916297           0.807143            0.855822           0.037335 0.014452
+
+## DERMGATE1 HAM
+                  variant  n_seeds  bacc_mean  bacc_sd
+              V0 backbone        5   0.726586 0.014342
+                  V1 +DGX        5   0.666333 0.018102
+   V2 +DGX causal (1-dir)        5   0.656658 0.031191
+             V3 +DGX +SSM        5   0.676181 0.029135
+              V4 +DGX +KD        5   0.668257 0.006391
+V5 DermGate-Lite (staged)        5   0.660313 0.016343
+  V5-image (stage 1 only)        5   0.663893 0.008848
+   V5-meta (stage 2 only)        5   0.358153 0.008346
+      V6 joint end-to-end        5   0.659268 0.017041
+    V7 staged w/o warm-up        5   0.668354 0.018590
+    V8 late concatenation        5   0.656662 0.012695
+
+## DG TESTS
+                                       hypothesis        metric      diff     ci_lo     ci_hi     p supported_accuracy_part supported
+H4 V5 vs SwinV2-L (non-inferiority, margin 3 pts)          bacc -0.122752 -0.151670 -0.093527 0.000                   False       NaN
+                      H4-secondary V5 vs SwinV2-L  mel_sens@0.8 -0.098810 -0.153220 -0.046899 0.000                     NaN       NaN
+                   V5 vs V6 joint end-to-end (H5)          bacc -0.001408 -0.021824  0.019105 0.893                     NaN     False
+                      V5 vs V7 staged w/o warm-up          bacc  0.014762  0.000690  0.029815 0.041                     NaN       NaN
+                      V5 vs V8 late concatenation          bacc  0.015777  0.007152  0.023288 0.004                     NaN       NaN
+                    V5 vs V5-image (stage 1 only)          bacc  0.018129  0.007459  0.028416 0.001                     NaN       NaN
+                                V5 vs V0 backbone          bacc -0.037345 -0.055597 -0.019142 0.000                     NaN       NaN
+                                    V5 vs V1 +DGX          bacc  0.015692  0.001599  0.030844 0.037                     NaN       NaN
+                           V1 +DGX vs V0 backbone          bacc -0.053036 -0.072455 -0.034662 0.000                     NaN       NaN
+                V2 +DGX causal (1-dir) vs V1 +DGX          bacc -0.015379 -0.025849 -0.004076 0.009                     NaN       NaN
+                          V3 +DGX +SSM vs V1 +DGX          bacc  0.031361  0.013921  0.048920 0.001                     NaN       NaN
+                           V4 +DGX +KD vs V1 +DGX          bacc -0.003488 -0.015359  0.009187 0.621                     NaN       NaN
+              H6 JND adapter a=1 vs no adaptation pad_test bacc -0.003268 -0.014828  0.009463 0.590                     NaN     False
+                 JND adapter a=8 vs no adaptation pad_test bacc  0.020962 -0.001582  0.044721 0.064                     NaN       NaN
+                fusion fine-tune vs no adaptation pad_test bacc  0.061099  0.026505  0.095972 0.001                     NaN       NaN
+
+## DG PAD
+                                             variant      set  bacc_mean  bacc_sd  n_seeds
+                                       no adaptation pad_test   0.237790 0.022547        3
+                                       no adaptation ham_test   0.687609 0.015257        3
+                                     JND adapter a=1 pad_test   0.234522 0.024504        3
+                                     JND adapter a=1 ham_test   0.687609 0.015257        3
+JND adapter a=1 (adapter also applied to dermoscopy) ham_test   0.670409 0.009652        3
+                                     JND adapter a=8 pad_test   0.258752 0.019334        3
+                                     JND adapter a=8 ham_test   0.687609 0.015257        3
+JND adapter a=8 (adapter also applied to dermoscopy) ham_test   0.645417 0.021308        3
+                                    fusion fine-tune pad_test   0.298889 0.027452        3
+                                    fusion fine-tune ham_test   0.561631 0.019928        3
+
+## DG EFF
+      model    backbone  params_M   gflops  gpu_ms_fp32  gpu_ms_fp16  cpu_ms_1thread  cpu_ms_allthreads  onnx_fp32_MB  ort_max_abs_diff  ort_fp32_ms_1thread  ort_fp32_ms_allthreads int8  onnx_int8_MB  ort_int8_ms_1thread  ort_int8_ms_allthreads  int8_argmax_agree_fp32  ham_test_bacc_fp32_ort  ham_test_bacc_int8  jnd_adapter_cpu_ms_1thread
+dermgate_v5 repvit_m0_9  4.891972 0.837874      6.97855      9.77135        32.26455           19.78205      18.82619          0.000008              18.8074                 6.28775   ok      5.645318              15.3578                  8.6438                0.268796                0.701472             0.38934                      9.9564
+
+## ROBUST
+          model              label  brightness  contrast  gaussian_blur     jpeg  motion_blur    noise  mean_drop
+         vim_ti             Vim-Ti    0.154479  0.092018       0.085611 0.178096     0.063863 0.154757   0.121471
+       swinv2_l           SwinV2-L    0.097034  0.036369       0.149895 0.201007     0.102653 0.153716   0.123446
+       swinv2_b           SwinV2-B    0.136911  0.063744       0.182335 0.215039     0.118925 0.151730   0.144781
+       vmamba_b           VMamba-B    0.110225  0.047209       0.180562 0.216081     0.137202 0.186694   0.146329
+       vmamba_t           VMamba-T    0.119639  0.067956       0.199621 0.178650     0.117230 0.216389   0.149914
+     convnext_t         ConvNeXt-T    0.127113  0.101543       0.152299 0.180688     0.123797 0.264025   0.158244
+     convnext_b         ConvNeXt-B    0.138487  0.097433       0.192959 0.210554     0.151302 0.215595   0.167722
+       swinv2_t           SwinV2-T    0.156207  0.071009       0.225750 0.276821     0.142195 0.182048   0.175671
+     mambaout_t         MambaOut-T    0.171439  0.088786       0.216444 0.283993     0.125575 0.206867   0.182184
+  mobilenetv4_s MobileNetV4-Conv-S    0.256964  0.167531       0.197732 0.114431     0.122249 0.280222   0.189855
+    mobilevit_s        MobileViT-S    0.213719  0.119431       0.224710 0.245243     0.136278 0.330299   0.211613
+   fasternet_t0       FasterNet-T0    0.255428  0.175631       0.168577 0.199404     0.133675 0.341787   0.212417
+   mobileone_s1       MobileOne-S1    0.248951  0.177895       0.185062 0.174443     0.143822 0.445818   0.229332
+     starnet_s2         StarNet-S2    0.253637  0.181122       0.176511 0.234965     0.112916 0.423831   0.230497
+  mobilenetv3_l      MobileNetV3-L    0.248109  0.153011       0.245059 0.156184     0.162405 0.453017   0.236298
+efficientnet_b0    EfficientNet-B0    0.209812  0.164122       0.306757 0.225370     0.215816 0.512307   0.272364
+    repvit_m0_9        RepViT-M0.9    0.187506  0.142980       0.290985 0.325713     0.170401 0.579838   0.282904
+
+## XAI
+          model           label  energy_in_mask  pointing_hit  mask_area  deletion_auc  insertion_auc
+     convnext_b      ConvNeXt-B        0.722292      0.953426   0.420746      0.330212       0.588964
+     convnext_t      ConvNeXt-T        0.609846      0.893546   0.420746      0.278766       0.560932
+efficientnet_b0 EfficientNet-B0        0.771091      0.836993   0.420746      0.313567       0.410140
+     mambaout_t      MambaOut-T        0.338282      0.384564   0.420746      0.380663       0.434593
+  mobilenetv3_l   MobileNetV3-L        0.465626      0.371257   0.420746      0.291419       0.432618
+    mobilevit_s     MobileViT-S        0.805014      0.977379   0.420746      0.215993       0.384003
+       swinv2_b        SwinV2-B        0.442074      0.448436   0.420746      0.415593       0.471102
+       swinv2_l        SwinV2-L        0.513907      0.848969   0.420746      0.350867       0.541982
+       swinv2_t        SwinV2-T        0.479958      0.505655   0.420746      0.383804       0.415189
+         vim_ti          Vim-Ti        0.327612      0.290752   0.420746      0.455461       0.459463
+       vmamba_b        VMamba-B        0.293413      0.077179   0.420746      0.409297       0.444352
+       vmamba_t        VMamba-T        0.501000      0.506986   0.420746      0.350365       0.411819
+
+## CASCADE OPS ham_test
+              edge    cloud         unc  safety  val_referral  referral  cascade_bacc  cloud_bacc  edge_bacc  bacc_diff  cascade_mel_sens  cloud_mel_sens  random_bacc_same_rate  oracle_bacc  oracle_referral H3_supported
+     mobilenetv3_l swinv2_l max_softmax   False      0.909514  0.909381      0.807801    0.811993   0.669395  -0.004192          0.891667         0.90119               0.799170     0.878571         0.433666        False
+     mobilenetv3_l swinv2_l max_softmax    True      0.947305  0.940652      0.804392    0.811993   0.669395  -0.007602          0.882143         0.90119               0.803667     0.878571         0.433666        False
+     mobilenetv3_l swinv2_l     entropy   False      0.899534  0.899667      0.803751    0.811993   0.669395  -0.008243          0.889286         0.90119               0.797731     0.878571         0.433666        False
+     mobilenetv3_l swinv2_l     entropy    True      0.947838  0.939987      0.801882    0.811993   0.669395  -0.010111          0.883333         0.90119               0.803575     0.878571         0.433666        False
+     mobilenetv3_l swinv2_l      margin   False      0.909514  0.908716      0.805636    0.811993   0.669395  -0.006357          0.889286         0.90119               0.799021     0.878571         0.433666        False
+     mobilenetv3_l swinv2_l      margin    True      0.946640  0.941450      0.804474    0.811993   0.669395  -0.007520          0.885714         0.90119               0.803775     0.878571         0.433666        False
+mobilenetv3_l_int8 swinv2_l max_softmax   False      0.929474  0.932136      0.804546    0.811993   0.608267  -0.007448          0.880952         0.90119               0.798207     0.867997         0.483300        False
+mobilenetv3_l_int8 swinv2_l max_softmax    True      0.952894  0.948104      0.805679    0.811993   0.608267  -0.006315          0.878571         0.90119               0.801450     0.867997         0.483300        False
+mobilenetv3_l_int8 swinv2_l     entropy   False      0.919494  0.921357      0.800194    0.811993   0.608267  -0.011800          0.883333         0.90119               0.796023     0.867997         0.483300        False
+mobilenetv3_l_int8 swinv2_l     entropy    True      0.954225  0.949434      0.806086    0.811993   0.608267  -0.005908          0.880952         0.90119               0.801760     0.867997         0.483300        False
+mobilenetv3_l_int8 swinv2_l      margin   False      0.929474  0.931603      0.802632    0.811993   0.608267  -0.009361          0.879762         0.90119               0.798078     0.867997         0.483300        False
+mobilenetv3_l_int8 swinv2_l      margin    True      0.954358  0.949168      0.805537    0.811993   0.608267  -0.006456          0.877381         0.90119               0.801678     0.867997         0.483300        False
+       dermgate_v5 swinv2_l max_softmax   False      0.889554  0.894877      0.813844    0.811993   0.660313   0.001851          0.879762         0.90119               0.795844     0.866330         0.553160        False
+       dermgate_v5 swinv2_l max_softmax    True      0.936261  0.931870      0.810583    0.811993   0.660313  -0.001411          0.873810         0.90119               0.801214     0.866330         0.553160        False
+       dermgate_v5 swinv2_l     entropy   False      0.909514  0.913506      0.815855    0.811993   0.660313   0.003861          0.882143         0.90119               0.798467     0.866330         0.553160        False
+       dermgate_v5 swinv2_l     entropy    True      0.941184  0.936926      0.812821    0.811993   0.660313   0.000828          0.876190         0.90119               0.802053     0.866330         0.553160        False
+       dermgate_v5 swinv2_l      margin   False      0.879574  0.883566      0.808131    0.811993   0.660313  -0.003862          0.877381         0.90119               0.793599     0.866330         0.553160        False
+       dermgate_v5 swinv2_l      margin    True      0.936793  0.932934      0.808876    0.811993   0.660313  -0.003117          0.871429         0.90119               0.801375     0.866330         0.553160        False
+      dermgate2_v5 swinv2_l max_softmax   False      0.889554  0.896740      0.804348    0.811993   0.689241  -0.007645          0.876190         0.90119               0.799338     0.869256         0.440053        False
+      dermgate2_v5 swinv2_l max_softmax    True      0.932668  0.934132      0.808086    0.811993   0.689241  -0.003907          0.871429         0.90119               0.803685     0.869256         0.440053        False
+      dermgate2_v5 swinv2_l     entropy   False      0.879574  0.885828      0.802991    0.811993   0.689241  -0.009002          0.877381         0.90119               0.797912     0.869256         0.440053        False
+      dermgate2_v5 swinv2_l     entropy    True      0.932801  0.932934      0.806125    0.811993   0.689241  -0.005869          0.872619         0.90119               0.803533     0.869256         0.440053        False
+      dermgate2_v5 swinv2_l      margin   False      0.889554  0.897272      0.805711    0.811993   0.689241  -0.006282          0.876190         0.90119               0.799398     0.869256         0.440053        False
+      dermgate2_v5 swinv2_l      margin    True      0.932801  0.933466      0.805807    0.811993   0.689241  -0.006186          0.870238         0.90119               0.803580     0.869256         0.440053        False
+min referral ham_test 0.8836 n_ops 24 H3 true 0
+
+## COST per model head
+          model              label  usd_per_1000_marginal  usd_per_1000_spot  usd_per_1000_low_util  gpu_J_per_img  capacity_img_per_day_one_gpu
+  mobilenetv3_l      MobileNetV3-L               0.000087           0.000041               0.000430       0.017077                  1.041132e+09
+efficientnet_b0    EfficientNet-B0               0.000107           0.000051               0.000530       0.030929                  8.447277e+08
+    mobilevit_s        MobileViT-S               0.000378           0.000179               0.001872       0.099793                  2.390881e+08
+         vim_ti             Vim-Ti               0.000648           0.000307               0.003213       0.169426                  1.393165e+08
+     convnext_t         ConvNeXt-T               0.000263           0.000125               0.001299       0.087439                  3.448885e+08
+       swinv2_t           SwinV2-T               0.000451           0.000214               0.002230       0.147748                  2.007992e+08
+       vmamba_t           VMamba-T               0.000568           0.000270               0.002809       0.184613                  1.594116e+08
+     mambaout_t         MambaOut-T               0.000343           0.000163               0.001699       0.105705                  2.635054e+08
+     convnext_b         ConvNeXt-B               0.000578           0.000274               0.002859       0.181992                  1.566141e+08
+       swinv2_b           SwinV2-B               0.000960           0.000455               0.004750       0.296328                  9.428242e+07
+       vmamba_b           VMamba-B               0.001634           0.000775               0.008086       0.515481                  5.538342e+07
+    repvit_m0_9        RepViT-M0.9               0.000089           0.000042               0.000442       0.021680                  1.011943e+09
+   mobileone_s1       MobileOne-S1               0.000064           0.000030               0.000319       0.015764                  1.401083e+09
+  mobilenetv4_s MobileNetV4-Conv-S               0.000070           0.000033               0.000347       0.013496                  1.290164e+09
+     starnet_s2         StarNet-S2               0.000077           0.000036               0.000379       0.026093                  1.182890e+09
+   fasternet_t0       FasterNet-T0               0.000056           0.000027               0.000280       0.010776                  1.596792e+09
+       swinv2_l           SwinV2-L               0.002889           0.001371               0.014294       0.913828                  3.132952e+07
+
+## TORNADO
+parameter  low_value   high_value  saving_low  saving_high  saving_base
+    price   0.870000     2.235000  -99.960092   -99.899217   -99.915896
+     util   0.100000     0.900000  -99.583916   -99.952783   -99.915896
+      kwh   0.080000     0.300000  -99.916414   -99.914788   -99.915896
+ referral   0.783566     0.983566  -99.843664   -99.988129   -99.915896
+   volume 100.000000 10000.000000  -99.991590   -99.158965   -99.915896
+
+## IMBALANCE single file
+     model   imbalance       set     bacc  macro_f1  mel_sens@0.8
+convnext_t weighted_ce   ham_val 0.752037  0.658544      0.839286
+convnext_t weighted_ce  ham_test 0.786565  0.665112      0.863095
+convnext_t weighted_ce isic_test 0.754816  0.675752      0.865497
+convnext_t weighted_ce       pad 0.259143  0.240794      0.307692
+convnext_t     sampler   ham_val 0.741797  0.727419      0.892857
+convnext_t     sampler  ham_test 0.773976  0.755564      0.886905
+convnext_t     sampler isic_test 0.723143  0.730575      0.818713
+convnext_t     sampler       pad 0.327369  0.233581      0.384615
+  swinv2_t weighted_ce   ham_val 0.745894  0.618539      0.910714
+  swinv2_t weighted_ce  ham_test 0.808686  0.662581      0.916667
+  swinv2_t weighted_ce isic_test 0.744756  0.638205      0.918129
+  swinv2_t weighted_ce       pad 0.342740  0.319001      0.576923
+  swinv2_t     sampler   ham_val 0.740901  0.724854      0.916667
+  swinv2_t     sampler  ham_test 0.803385  0.774835      0.898810
+  swinv2_t     sampler isic_test 0.737402  0.737091      0.918129
+  swinv2_t     sampler       pad 0.434473  0.317646      0.576923
+  vmamba_t weighted_ce   ham_val 0.767576  0.652719      0.880952
+  vmamba_t weighted_ce  ham_test 0.792273  0.669593      0.886905
+  vmamba_t weighted_ce isic_test 0.728994  0.649440      0.853801
+  vmamba_t weighted_ce       pad 0.282165  0.269593      0.596154
+  vmamba_t     sampler   ham_val 0.773947  0.720267      0.815476
+  vmamba_t     sampler  ham_test 0.830042  0.786084      0.875000
+  vmamba_t     sampler isic_test 0.774958  0.741737      0.859649
+  vmamba_t     sampler       pad 0.380119  0.280815      0.365385
+XAI NPZ keys ['cases', 'images', 'masks', 'gradcampp_mobilenetv3_l', 'scorecam_mobilenetv3_l', 'pred_mobilenetv3_l', 'gradcampp_efficientnet_b0', 'scorecam_efficientnet_b0', 'pred_efficientnet_b0', 'gradcampp_mobilevit_s', 'scorecam_mobilevit_s', 'pred_mobilevit_s', 'gradcampp_vim_ti', 'scorecam_vim_ti', 'pred_vim_ti', 'gradcampp_convnext_t', 'scorecam_convnext_t', 'pred_convnext_t', 'gradcampp_swinv2_t', 'scorecam_swinv2_t', 'pred_swinv2_t', 'gradcampp_vmamba_t', 'scorecam_vmamba_t', 'pred_vmamba_t', 'gradc

@@ -1,0 +1,23 @@
+{
+ "resumed": true,
+ "model": "fasternet_t0_rep",
+ "labels": [
+  "ACK",
+  "BCC",
+  "MEL",
+  "NEV",
+  "SCC",
+  "SEK"
+ ],
+ "lr": 0.001,
+ "teacher": "convnext_t",
+ "kd_alpha": 0.5,
+ "kd_T": 2.0,
+ "pad_test_bacc_folded": 0.6119664065402651,
+ "teacher_pad_test_bacc": 0.6698998825314885,
+ "fold_max_abs": 1.6689300537109375e-06,
+ "int8_path": ".\\runs\\pad6\\student_fasternet_rep_s0\\student.int8.onnx",
+ "int8_MB": 2.810185432434082,
+ "int8_pad_test_bacc": 0.6258071685570831,
+ "fp32_onnx_MB": 10.068511009216309
+}

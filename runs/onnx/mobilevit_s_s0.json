@@ -1,0 +1,1 @@
+{"model": "mobilevit_s", "seed": 0, "onnx_export": "ok", "export_s": 1.1296260356903076, "onnx_fp32_MB": 19.03024673461914, "ort_max_abs_diff": 1.150369644165039e-05, "ort_argmax_agree": 1.0, "int8": "ok", "onnx_int8_MB": 5.559779167175293, "int8_argmax_agree_fp32": 0.546875}
