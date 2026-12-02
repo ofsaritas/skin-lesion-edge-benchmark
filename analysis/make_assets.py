@@ -25,12 +25,14 @@ OUT.mkdir(exist_ok=True)
 
 plt.rcParams.update({
     "font.family": "DejaVu Serif",
-    "font.size": 8,
-    "axes.labelsize": 8,
-    "axes.titlesize": 9,
-    "legend.fontsize": 7,
-    "xtick.labelsize": 7,
-    "ytick.labelsize": 7,
+    # Figures are 7.2 in wide and scaled to the 5.15 in text width (factor 0.715),
+    # so these sizes print at roughly 7 to 8 pt.
+    "font.size": 11,
+    "axes.labelsize": 11,
+    "axes.titlesize": 12,
+    "legend.fontsize": 10,
+    "xtick.labelsize": 10,
+    "ytick.labelsize": 10,
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
     "axes.spines.top": False,
@@ -367,7 +369,7 @@ data_xy = {
     "EfficientNet-B0": (40, 0.748),
     "RepViT-M0.9": (42, 0.700),
     "MobileNetV4-Conv-S": (9.0, 0.582),
-    "MambaOut-T": (175, 0.742),
+    "MambaOut-T": (200, 0.722),
 }
 # (dx, dy, ha) in points; labels sit beside their own point so no leader lines cross.
 offsets = {
@@ -385,12 +387,12 @@ offsets = {
 for _, r in fam.iterrows():
     if r.label in data_xy:
         ax.annotate(r.label, (r.cpu_ms_1thread, r.bacc_mean), textcoords="data",
-                    xytext=data_xy[r.label], fontsize=5.5, color="0.15",
+                    xytext=data_xy[r.label], fontsize=9, color="0.15",
                     arrowprops={"arrowstyle": "-", "lw": 0.4, "color": "0.45"})
     else:
         dx, dy, ha = offsets.get(r.label, (4, 4, "left"))
         ax.annotate(r.label, (r.cpu_ms_1thread, r.bacc_mean), textcoords="offset points",
-                    xytext=(dx, dy), ha=ha, fontsize=5.5, color="0.15")
+                    xytext=(dx, dy), ha=ha, fontsize=9, color="0.15")
 ax.set_xscale("log")
 ax.set_xlabel("Single-thread CPU latency, PyTorch eager, batch 1 (ms)")
 ax.set_ylabel("Internal-test balanced accuracy")
@@ -420,10 +422,10 @@ ax.set_yticklabels(labels)
 ax.set_xlabel("Balanced accuracy")
 ax.set_xlim(0.15, 0.95)
 ax.axvline(0.2, color="0.6", lw=0.5, ls="--")
-ax.legend(frameon=False, loc="lower right")
+ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3)
 fig.tight_layout()
-fig.savefig(OUT / "fig2_shift.pdf")
-fig.savefig(OUT / "fig2_shift.png", dpi=300)
+fig.savefig(OUT / "fig2_shift.pdf", bbox_inches="tight")
+fig.savefig(OUT / "fig2_shift.png", dpi=300, bbox_inches="tight")
 plt.close()
 
 # INT8 delta on ham_test
@@ -460,7 +462,7 @@ ax.scatter([op.referral], [op.cascade_bacc], color=C_SSM, zorder=4, label="Pre-s
 ax.axhline(op.cloud_bacc, color="0.4", lw=0.7, label=f"Cloud SwinV2-L ({op.cloud_bacc:.3f})")
 ax.axvline(0.30, color="0.55", lw=0.6, ls=":")
 ax.set_xlabel("Fraction referred to the cloud model")
-ax.set_ylabel("Cascade balanced accuracy, HAM10000 internal test")
+ax.set_ylabel("Cascade balanced accuracy\n(HAM10000 internal test)")
 ax.set_xlim(0, 1)
 ax.set_ylim(0.65, 0.85)
 ax.legend(frameon=False, loc="lower right")
@@ -489,8 +491,8 @@ cats = [
     ("Teacher\nleak form", [r["fused"] for r in visit_records if r["arm"] == "leak" and r["role"] == "teacher"]),
     ("MNv4\nimage", [r["image"] for r in visit_records if r["arm"] == "clean" and r["role"] == "student"]),
     ("MNv4\nclean form", [r["fused"] for r in visit_records if r["arm"] == "clean" and r["role"] == "student"]),
-    ("MNv4 INT8\nimage", [r["int8"] for r in visit_records if r["arm"] == "clean" and r["role"] == "student"]),
-    ("MNv4 INT8\n+ form", [r["int8_fused"] for r in visit_records if r["arm"] == "clean" and r["role"] == "student"]),
+    ("MNv4\nINT8\nimage", [r["int8"] for r in visit_records if r["arm"] == "clean" and r["role"] == "student"]),
+    ("MNv4\nINT8\n+ form", [r["int8_fused"] for r in visit_records if r["arm"] == "clean" and r["role"] == "student"]),
 ]
 means = [np.mean(v) for _, v in cats]
 sds = [np.std(v, ddof=1) for _, v in cats]
