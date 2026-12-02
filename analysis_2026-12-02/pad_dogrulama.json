@@ -1,0 +1,257 @@
+{
+ "n_images": 460,
+ "n_patients": 277,
+ "image_ids_unique": true,
+ "label_counts": {
+  "BCC": 169,
+  "ACK": 146,
+  "NEV": 49,
+  "SEK": 47,
+  "SCC": 38,
+  "MEL": 11
+ },
+ "MEL_images_patients_lesions": [
+  11,
+  8,
+  8
+ ],
+ "expected_460_277_MEL_11_8_8_ok": true,
+ "pad_row_points_to_same_image_in_pad_csv": true,
+ "cache_pad_test_equals_cache_pad_rows": true,
+ "PAD_trained_pad_test_y_equals_csv_labels": true,
+ "class_denominators_images": {
+  "MEL": 11,
+  "NEV": 49,
+  "BCC": 169
+ },
+ "class_denominators_patients": {
+  "MEL": 8,
+  "NEV": 37,
+  "BCC": 103
+ },
+ "class_denominators_lesions": {
+  "MEL": 8,
+  "NEV": 44,
+  "BCC": 131
+ },
+ "stored_vs_recomputed_bacc": [
+  {
+   "file": "teacher_convnext_t_s0",
+   "stored_pad_test_bacc": null,
+   "recomputed": 0.6698998825314885,
+   "abs_diff": null
+  },
+  {
+   "file": "teacher_convnext_t_s1",
+   "stored_pad_test_bacc": null,
+   "recomputed": 0.688827928575491,
+   "abs_diff": null
+  },
+  {
+   "file": "teacher_convnext_t_s2",
+   "stored_pad_test_bacc": null,
+   "recomputed": 0.6816623113848225,
+   "abs_diff": null
+  },
+  {
+   "file": "teacher_convnext_t_s3",
+   "stored_pad_test_bacc": null,
+   "recomputed": 0.6345338452976362,
+   "abs_diff": null
+  },
+  {
+   "file": "teacher_convnext_t_s4",
+   "stored_pad_test_bacc": null,
+   "recomputed": 0.6683283931991367,
+   "abs_diff": null
+  },
+  {
+   "file": "student_mobilenetv4_s_s0",
+   "stored_pad_test_bacc": 0.6360595206512211,
+   "recomputed": 0.6360595206512211,
+   "abs_diff": 0.0
+  },
+  {
+   "file": "student_mobilenetv4_s_s1",
+   "stored_pad_test_bacc": 0.6254352863224212,
+   "recomputed": 0.6254352863224212,
+   "abs_diff": 0.0
+  },
+  {
+   "file": "student_mobilenetv4_s_s2",
+   "stored_pad_test_bacc": 0.6570790004449681,
+   "recomputed": 0.6570790004449681,
+   "abs_diff": 0.0
+  },
+  {
+   "file": "student_mobilenetv4_s_s3",
+   "stored_pad_test_bacc": 0.6091895667488546,
+   "recomputed": 0.6091895667488546,
+   "abs_diff": 0.0
+  },
+  {
+   "file": "student_mobilenetv4_s_s4",
+   "stored_pad_test_bacc": 0.6479638709786838,
+   "recomputed": 0.6479638709786838,
+   "abs_diff": 0.0
+  },
+  {
+   "file": "student_mobilenetv4_s_s0.int8.onnx",
+   "stored_pad_test_bacc": 0.6183385923310359,
+   "recomputed": 0.6183385923310359,
+   "abs_diff": 0.0,
+   "sha256": "b447738d6cea7c7d"
+  },
+  {
+   "file": "student_mobilenetv4_s_s1.int8.onnx",
+   "stored_pad_test_bacc": 0.6200084008674888,
+   "recomputed": 0.6200084008674888,
+   "abs_diff": 0.0,
+   "sha256": "b9d98f4b6e24d4bc"
+  },
+  {
+   "file": "student_mobilenetv4_s_s2.int8.onnx",
+   "stored_pad_test_bacc": 0.6254704078238403,
+   "recomputed": 0.6254704078238403,
+   "abs_diff": 0.0,
+   "sha256": "574657c6db1d47ab"
+  },
+  {
+   "file": "student_mobilenetv4_s_s3.int8.onnx",
+   "stored_pad_test_bacc": 0.6129938157473394,
+   "recomputed": 0.6129938157473394,
+   "abs_diff": 0.0,
+   "sha256": "14c175f32427190c"
+  },
+  {
+   "file": "student_mobilenetv4_s_s4.int8.onnx",
+   "stored_pad_test_bacc": 0.649236327945943,
+   "recomputed": 0.649236327945943,
+   "abs_diff": 0.0,
+   "sha256": "6a672ca24693789f"
+  }
+ ],
+ "max_abs_diff_stored_vs_recomputed": 0.0,
+ "int8_preprocess": "data/cache/pad_test.npy, centre crop 224 of 256, /255, per-channel mean/std of the timm model config, NCHW float32, batch 32, CPUExecutionProvider (same as export_int8 in src/pad6_train.py)",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "class_order_dermoscopy": [
+  "MEL",
+  "NV",
+  "BCC",
+  "AKIEC",
+  "BKL",
+  "DF",
+  "VASC"
+ ],
+ "class_order_pad": [
+  "ACK",
+  "BCC",
+  "MEL",
+  "NEV",
+  "SCC",
+  "SEK"
+ ],
+ "class_map_used": {
+  "MEL": "HAM MEL idx0 / PAD MEL idx2",
+  "NEV": "HAM NV idx1 / PAD NEV idx3",
+  "BCC": "HAM BCC idx2 / PAD BCC idx1"
+ },
+ "arm_rows": {
+  "ConvNeXt-T|Derm FP32": {
+   "matched": 460,
+   "missing": 0,
+   "duplicated": 0,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "MobileNetV4-Conv-S|Derm FP32": {
+   "matched": 460,
+   "missing": 0,
+   "duplicated": 0,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "ConvNeXt-T|PAD FP32": {
+   "matched": 460,
+   "missing": 0,
+   "duplicated": 0,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "MobileNetV4-Conv-S|PAD FP32": {
+   "matched": 460,
+   "missing": 0,
+   "duplicated": 0,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "MobileNetV4-Conv-S|PAD INT8": {
+   "matched": 460,
+   "missing": 0,
+   "duplicated": 0,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "bootstrap": {
+  "replicates": 10000,
+  "seed": 20261202,
+  "unit": "patient (all images of a resampled patient together)",
+  "shared_across": "both arms and all 5 seeds use the same resample; seed differences are averaged inside each replicate",
+  "absent_class_rule": "replicates in which the class has no image are excluded for that class (macro: excluded if any of the three is absent); counts in csv",
+  "interval": "percentile 2.5 to 97.5 of the within-replicate seed-mean difference"
+ },
+ "source_files": {
+  "ConvNeXt-T|Derm FP32": [
+   "runs\\main\\convnext_t_lr0.0003_s0\\logits.npz [key pad, rows pad_row]",
+   "... 5 seeds"
+  ],
+  "MobileNetV4-Conv-S|Derm FP32": [
+   "runs\\main\\mobilenetv4_s_lr0.0003_s0\\logits.npz [key pad, rows pad_row]",
+   "... 5 seeds"
+  ],
+  "ConvNeXt-T|PAD FP32": [
+   "runs\\pad6\\teacher_convnext_t_s0\\logits_pad.npz [key pad_test]",
+   "... 5 seeds"
+  ],
+  "MobileNetV4-Conv-S|PAD FP32": [
+   "runs\\pad6\\student_mobilenetv4_s_s0\\logits_pad.npz [key pad_test]",
+   "... 5 seeds"
+  ],
+  "MobileNetV4-Conv-S|PAD INT8": [
+   "runs\\pad6\\student_mobilenetv4_s_s0\\student.int8.onnx [ONNX Runtime CPU re-inference]",
+   "... 5 seeds"
+  ]
+ }
+}

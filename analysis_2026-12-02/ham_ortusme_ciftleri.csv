@@ -1,0 +1,19 @@
+pair,similarity,image_a,image_b,source,found_in_index,lesion_a,lesion_b,split_a,split_b,dx_a,dx_b,different_lesion_id,crosses_splits,direction
+1,0.985353,ISIC_0033481,ISIC_0033421,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004198,HAM_0004196,train,train,NV,NV,True,False,same split
+2,0.983139,ISIC_0033556,ISIC_0032634,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004199,HAM_0004184,val,train,NV,NV,True,True,train-val
+3,0.976302,ISIC_0029152,ISIC_0033173,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0003816,HAM_0003813,train,train,NV,NV,True,False,same split
+4,0.975478,ISIC_0029036,ISIC_0027027,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0000955,HAM_0007604,train,test,BKL,BKL,True,True,test-train
+5,0.97255,ISIC_0027820,ISIC_0028209,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0001310,HAM_0002096,test,val,BKL,BKL,True,True,test-val
+6,0.966314,ISIC_0027689,ISIC_0032647,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0003819,HAM_0003814,val,train,NV,NV,True,True,train-val
+7,0.966134,ISIC_0030906,ISIC_0024879,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004847,HAM_0001387,train,test,NV,NV,True,True,test-train
+8,0.965987,ISIC_0033391,ISIC_0034186,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0001186,HAM_0000825,test,train,BKL,BKL,True,True,test-train
+9,0.965564,ISIC_0025226,ISIC_0030074,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004919,HAM_0000140,test,train,NV,NV,True,True,test-train
+10,0.964389,ISIC_0026087,ISIC_0025664,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0002378,HAM_0004619,train,train,NV,NV,True,False,same split
+11,0.962573,ISIC_0024736,ISIC_0029748,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0003762,HAM_0006260,train,val,NV,NV,True,True,train-val
+12,0.962374,ISIC_0024770,ISIC_0027811,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0000106,HAM_0006346,test,train,BKL,BKL,True,True,test-train
+13,0.956896,ISIC_0027162,ISIC_0029061,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004905,HAM_0003881,train,train,BKL,BKL,True,False,same split
+14,0.956433,ISIC_0024602,ISIC_0032283,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0002984,HAM_0003021,test,train,BKL,BKL,True,True,test-train
+15,0.955529,ISIC_0029625,ISIC_0024629,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004292,HAM_0005793,val,train,NV,NV,True,True,train-val
+16,0.954566,ISIC_0030000,ISIC_0031392,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0004735,HAM_0007465,train,train,NV,NV,True,False,same split
+17,0.95412,ISIC_0024437,ISIC_0031299,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0002566,HAM_0003384,train,train,NV,NV,True,False,same split
+18,0.951739,ISIC_0033374,ISIC_0033417,Fig5 / authors' newly_discovered_duplicates.csv,True,HAM_0006766,HAM_0007301,train,train,NV,NV,True,False,same split

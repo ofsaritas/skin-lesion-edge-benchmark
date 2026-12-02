@@ -1,0 +1,113 @@
+{
+ "rows": 10015,
+ "image_ids_unique": true,
+ "per_split": {
+  "train": {
+   "images": 7009,
+   "lesions": 5229
+  },
+  "val": {
+   "images": 1503,
+   "lesions": 1122
+  },
+  "test": {
+   "images": 1503,
+   "lesions": 1119
+  }
+ },
+ "image_id_overlap": {
+  "train-val": 0,
+  "train-test": 0,
+  "val-test": 0
+ },
+ "lesion_id_overlap": {
+  "train-val": 0,
+  "train-test": 0,
+  "val-test": 0
+ },
+ "pairs_in_source": 18,
+ "pairs_found_in_index": 18,
+ "pairs_with_different_lesion_id": 18,
+ "pairs_crossing_splits": 11,
+ "crossing_by_direction": {
+  "test-train": 6,
+  "train-val": 4,
+  "test-val": 1
+ },
+ "unique_images_in_pairs": 36,
+ "unique_lesions_in_pairs": 36,
+ "image_in_more_than_one_pair": 0,
+ "pair_groups": 18,
+ "pair_group_sizes": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "test_lesions_linked_to_train_or_val": 7,
+ "test_images_excluded": 7,
+ "test_lesions_excluded": 7,
+ "test_images_total": 1503,
+ "test_lesions_total": 1119,
+ "excluded_by_class": {
+  "BKL": 5,
+  "NV": 2
+ },
+ "linked_lesion_reasons": {
+  "HAM_0007604": [
+   "published pair with train image ISIC_0029036"
+  ],
+  "HAM_0001310": [
+   "published pair with val image ISIC_0028209"
+  ],
+  "HAM_0001387": [
+   "published pair with train image ISIC_0030906"
+  ],
+  "HAM_0001186": [
+   "published pair with train image ISIC_0034186"
+  ],
+  "HAM_0004919": [
+   "published pair with train image ISIC_0030074"
+  ],
+  "HAM_0000106": [
+   "published pair with train image ISIC_0027811"
+  ],
+  "HAM_0002984": [
+   "published pair with train image ISIC_0032283"
+  ]
+ },
+ "ham_test_csv_order_equals_split_test_order": true,
+ "ham_test_csv_labels_equal": true,
+ "sensitivity_mean_over_5_seeds": {
+  "ConvNeXt-Base": {
+   "balanced_acc_all": 0.831,
+   "balanced_acc_excluded": 0.8299,
+   "diff": -0.0011,
+   "acc_all": 0.809,
+   "acc_excluded": 0.8084,
+   "n_seeds": 5
+  },
+  "SwinV2-Large": {
+   "balanced_acc_all": 0.812,
+   "balanced_acc_excluded": 0.8112,
+   "diff": -0.0008,
+   "acc_all": 0.809,
+   "acc_excluded": 0.8084,
+   "n_seeds": 5
+  }
+ }
+}

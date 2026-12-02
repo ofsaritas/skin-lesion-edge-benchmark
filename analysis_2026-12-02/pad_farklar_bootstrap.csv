@@ -1,0 +1,13 @@
+comparison,class,diff_pp_observed_mean_over_5_seeds,ci95_low_pp,ci95_high_pp,n_images,n_patients,n_lesions,bootstrap_replicates,replicates_class_absent_excluded,bootstrap_seed,raw_correct_new_per_seed,raw_correct_ref_per_seed
+ConvNeXt-T: PAD FP32 minus Derm FP32 (training data and recipe change together),MEL,58.18181818181818,20.0,87.27272727272727,11,8,8,10000,3,20261202,8/9/8/6/9,0/2/2/2/2
+ConvNeXt-T: PAD FP32 minus Derm FP32 (training data and recipe change together),NEV,26.530612244897956,12.075309043591409,40.888888888888886,49,37,44,10000,0,20261202,38/35/35/35/34,23/31/22/20/16
+ConvNeXt-T: PAD FP32 minus Derm FP32 (training data and recipe change together),BCC,27.810650887573964,19.997560975609755,35.93582887700535,169,103,131,10000,0,20261202,95/77/135/135/134,66/89/54/71/61
+ConvNeXt-T: PAD FP32 minus Derm FP32 (training data and recipe change together),"macro recall over MEL, NEV, BCC",37.507693771430034,23.91720349817285,48.6703851392376,229,,,10000,3,20261202,,
+"MobileNetV4-Conv-S: PAD FP32 minus Derm FP32 (training data, recipe and distillation change together)",MEL,56.363636363636374,35.0,68.0,11,8,8,10000,3,20261202,7/6/9/4/9,0/0/0/3/1
+"MobileNetV4-Conv-S: PAD FP32 minus Derm FP32 (training data, recipe and distillation change together)",NEV,39.183673469387756,27.368421052631582,50.82001366120218,49,37,44,10000,0,20261202,37/44/38/40/36,24/27/17/18/13
+"MobileNetV4-Conv-S: PAD FP32 minus Derm FP32 (training data, recipe and distillation change together)",BCC,42.366863905325445,34.54545454545455,49.93941208492107,169,103,131,10000,0,20261202,123/104/123/129/136,51/29/50/75/52
+"MobileNetV4-Conv-S: PAD FP32 minus Derm FP32 (training data, recipe and distillation change together)","macro recall over MEL, NEV, BCC",45.971391246116525,37.879051900480285,51.953264842153736,229,,,10000,3,20261202,,
+MobileNetV4-Conv-S: PAD INT8 minus PAD FP32 (quantisation only),MEL,3.6363636363636354,-8.888888888888888,16.000000000000004,11,8,8,10000,3,20261202,7/6/9/6/9,7/6/9/4/9
+MobileNetV4-Conv-S: PAD INT8 minus PAD FP32 (quantisation only),NEV,-2.0408163265306123,-3.8892276422764236,-0.4761904761904768,49,37,44,10000,0,20261202,36/42/38/38/36,37/44/38/40/36
+MobileNetV4-Conv-S: PAD INT8 minus PAD FP32 (quantisation only),BCC,2.011834319526624,0.2877697841726623,3.6765588235294104,169,103,131,10000,0,20261202,115/111/135/132/139,123/104/123/129/136
+MobileNetV4-Conv-S: PAD INT8 minus PAD FP32 (quantisation only),"macro recall over MEL, NEV, BCC",1.2024605431198825,-3.1393435136292287,5.431825004888744,229,,,10000,3,20261202,,
