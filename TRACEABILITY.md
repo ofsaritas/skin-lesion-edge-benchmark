@@ -22,3 +22,8 @@ Chain: `src/prepare_data.py` -> training scripts (`runs/`) -> analysis scripts (
 | Corruptions | `robustness_summary.csv` | `robustness.py` |
 | Explanation scores | `xai_summary.csv`, `xai_per_image.csv` | `xai.py` |
 | Imbalance ablation | `ablation_imbalance.csv` | `run_all.py` (runs), `recheck_extras.py` |
+| Duplicate-pair audit, shared-diagnosis PAD comparison | `analysis_2026-12-02/*.csv`, `RAPOR.md` | `analysis_2026-12-02/analiz1_ham_ortusme.py`, `analiz2_pad_eslestirme.py` |
+| H1/H2 lesion-cluster bootstrap | `analysis_2026-12-02/ham_h1_h2_lesion_bootstrap.csv` | `analysis_2026-12-02/ham_h1_h2_lesion_bootstrap.py` |
+| Smartphone latency (Huawei Mate 20 lite) | `phone_benchmark/vli-benchmark.csv` (raw, SHA-256 10996608...3a24), `phone_latency_summary.csv` | `phone_benchmark/analyze_phone_benchmark.py`, app source `phone_benchmark/src/BenchmarkActivity.java` |
+
+The analysis scripts in `analysis_2026-12-02/` expect the original project layout (`src/`, `runs/`, `data/index/`). The phone benchmark ONNX files are the seed-0 PAD students from `runs/pad6/`, which are not stored here; the APK and build toolchain are also omitted.
