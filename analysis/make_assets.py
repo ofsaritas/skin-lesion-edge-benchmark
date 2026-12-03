@@ -454,11 +454,11 @@ plt.close()
 # Cascade curve
 curves = pd.read_csv(RES / "cascade_curves.csv")
 fig, ax = plt.subplots(figsize=(7.2, 4.2))
-for safety, ls, lab in ((False, "-", "Uncertainty gate"), (True, "--", "Uncertainty gate plus malignant referral")):
+for safety, ls, lab in ((False, "-", "Uncertainty gate"), (True, "--", "Uncertainty gate plus malignant-referral rule")):
     g = curves[(curves.edge == "mobilenetv3_l") & (curves.unc == "max_softmax") & (curves.safety == safety)].sort_values("ham_test_referral")
     ax.plot(g.ham_test_referral, g.ham_test_bacc, ls=ls, color=C_CNN, lw=1.3, label=lab)
 op = ops[(ops.set == "ham_test") & (ops.edge == "mobilenetv3_l") & (ops.unc == "max_softmax") & (ops.safety == False) & (ops.status == "ok")].iloc[0]
-ax.scatter([op.referral], [op.cascade_bacc], color=C_SSM, zorder=4, label="Pre-specified operating point")
+ax.scatter([op.referral], [op.cascade_bacc], color=C_SSM, zorder=4, label="Validation-selected operating point")
 ax.axhline(op.cloud_bacc, color="0.4", lw=0.7, label=f"Cloud SwinV2-L ({op.cloud_bacc:.3f})")
 ax.axvline(0.30, color="0.55", lw=0.6, ls=":")
 ax.set_xlabel("Fraction referred to the cloud model")
@@ -509,9 +509,26 @@ plt.close()
 
 # DermGate supplement figure
 dg_h = dg[dg.set == "ham_test"].copy()
+# Figure labels use the same variant names as Table 1 of Online Resource 1.
+FIGS_NAMES = {
+    "V0 backbone": "V0 backbone (RepViT-M0.9)",
+    "V1 +DGX": "V1 image block",
+    "V2 +DGX causal (1-dir)": "V2 causal one-direction",
+    "V3 +DGX +SSM": "V3 image block plus state-space branch",
+    "V4 +DGX +KD": "V4 image block plus distillation",
+    "V5 DermGate-Lite (staged)": "V5 staged",
+    "V5-image (stage 1 only)": "V5 image stage only",
+    "V5-meta (stage 2 only)": "V5 metadata stage only",
+    "V6 joint end-to-end": "V6 joint end-to-end",
+    "V7 staged w/o warm-up": "V7 staged without warm-up",
+    "V8 late concatenation": "V8 late concatenation",
+}
+missing = set(dg_h.variant) - set(FIGS_NAMES)
+assert not missing, missing
+dg_h["variant"] = dg_h.variant.map(FIGS_NAMES)
 fig, ax = plt.subplots(figsize=(7.2, 3.8))
 ax.barh(dg_h.variant, dg_h.bacc_mean, xerr=dg_h.bacc_sd, color=C_NEG, height=0.7, capsize=2)
-ax.axvline(dg_h.loc[dg_h.variant == "V0 backbone", "bacc_mean"].iloc[0], color=C_CNN, lw=0.8)
+ax.axvline(dg_h.loc[dg_h.variant == "V0 backbone (RepViT-M0.9)", "bacc_mean"].iloc[0], color=C_CNN, lw=0.8)
 ax.set_xlabel("HAM10000 internal-test balanced accuracy")
 fig.tight_layout()
 fig.savefig(OUT / "figS_dermgate.pdf")
